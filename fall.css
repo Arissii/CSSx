@@ -239,7 +239,7 @@ border-radius: 0px !important;
 box-shadow: none !important;  } */
  
 .panel {
-background: #EBA668 !important;
+background: rgba(235, 165, 103, 0.51) !important;
 background-image: url("https://www.transparenttextures.com/patterns/45-degree-fabric-dark.png");
 color: #HEX !important;
 border: none !important;
@@ -341,7 +341,7 @@ no it doesn't work if you just do background.
 may 8th: stop touchy */
 	
 #chatMessageList[data-pings="enabled"] .s-chat-message_mention {
-background-color: #FEFFFF !important;
+background-color: rgba(235, 165, 103, 0.51) !important;
 border-left: 6px solid #292728 !important;
 color: #292728 !important; }
 
