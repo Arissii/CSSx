@@ -79,7 +79,7 @@ H2 is not used anywhere in the default look unless you want to use it.
 H3 is used in the side bar (above the energy panel, achievement panel, etc. */
  
 h1 {
-color: #7C512C !important;
+color: #000000 !important;
 font-size: 64px;
 text-align: center !important;
 font-family: 'Ruslan Display', cursive;}
@@ -89,7 +89,7 @@ color: #7C512C !important;
 font-size: 24px;}
 
 h3 {
-color: #7C512C !important;
+color: #000000 !important;
 font-size: 18px;}
  
 /* LINKS
@@ -108,8 +108,8 @@ color: #000000 !important; }
 You can make it a solid color by either using a HEX code, or by setting the final number in RGBA to 1.0 */
    
 .container.main {
-background: rgba(55, 58, 39, 0.0);
-border: none;
+background: #000000 ;
+border: #FFFFFF ;
 box-shadow: none;
 border-radius: 5px; }
 .col-md-9 {
@@ -798,7 +798,7 @@ or fill out both i can't stop you but it'll be a clusterfuck */
 
 /* MEMBER ONLINE */
 .member-online {
-    background: #HEX;
+    background: #000000;
     content:url('none')!important;
 	border-radius: 5px;
     width:40px!important;
@@ -806,16 +806,7 @@ or fill out both i can't stop you but it'll be a clusterfuck */
 	margin:-10px;
 	margin-left:10px; }
 	
-/* MEMBER OFFLINE */
-.member-offline {
-    background: #HEX;
-    content:url('none')!important;
-	border-radius: 5px;
-    width:40px!important;
-    height:40px;
-	margin:-10px;
-	margin-left:10px;
-	filter: saturate(0%); }
+
 
 /* ALL CURRENCY ICONS - also by kat and pandora 
 if you do not want to change currency icons, simply delete this section of code */
