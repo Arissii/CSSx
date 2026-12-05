@@ -118,19 +118,19 @@ background: none; }
 /* TOPBAR, NAVBAR, & BREADCRUMB */
  
 .topbar {
-background: #292728 !important;
+background: rgba(68, 32, 0, 0.39) !important;
 color: #FEFFFF !important;
 border: #EBA668 !important;
 border-radius: 5px !important;  }
  
 .navbar {
-background: #292728 !important;
+background: rgba(68, 32, 0, 0.39) !important;
 color: #FEFFFF !important;
 border: #EBA668 !important;
 border-radius: 5px !important; }
 
 .navbar li a:hover {
-background: #292728 !important;
+background: rgba(68, 32, 0, 0.39) !important;
 color: #000000 !important; }
 
 /* This is mobile collapable navbar color changes.
