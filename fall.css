@@ -256,13 +256,13 @@ background: #EBA668 !important;
 border-radius: 0px !important; }
 
 /* ENERGY */ .progress-bar-warning { 
-background: #7C512C !important;
+background: #FEFFFF !important;
 color: #292728 !important;}
 /* HUNGER */ .progress-bar-danger { 
-background: #7C512C !important;
+background: #FEFFFF !important;
 color: #292728 !important;}
 /* EXP + ACHIEVEMENTS */ .progress-bar-success { 
-background: #7C512C !important;
+background: #FEFFFF !important;
 color: #292728 !important;}
 
 /* This is the text that reads Energy: X% */
@@ -381,10 +381,10 @@ Table - the background behind your table. You can make this a solid color by rep
 rgba(0, 0, 0, 0.0) with a HEX code, or by replacing the 0.0 with a 1.0 */
  
 .table {
-background: #EBA668;
-border: none !important;
+background: #FEFFFF;
+border: #7C512C !important;
 border-collapse: separate;
-border-radius: 0px; }
+border-radius: 5px; }
 
 /* .top is where your king's name is displayed
 .bottom is where your number of mutations within your pride is displayed
@@ -394,8 +394,8 @@ edit details, etc. */
 .top, .bottom, th {
 background: #7C512C !important;
 color: #292728 !important;
-border: none !important;
-border-radius: 0px !important; }
+border: #292728 !important;
+border-radius: 5px !important; }
 
 /* This removes the underline under the 'X mutations in your pride' link
 if you like it, you can just delete the code under this */
@@ -434,19 +434,7 @@ just don't use apostraphes (') in the actual text, that messes with the code
  
 /* CUSTOM KING TITLE - AFTER */
  
-#about > tbody > tr:nth-child(1) > td > div::after {
-    content:', The Dhampir';
-    font-size:17px;
-    
-}
- 
-/* CUSTOM KING TITLE - BEFORE */
- 
-#about > tbody > tr:nth-child(1) > td > div::before {
-    content:'The Dhampir';
-    font-size:17px;
-    
-}
+
 
 /* DEN ICON IMAGE REPLACEMENTS - These replace the custom images shown next to message, view trades, etc.
 if you don't want these changed, just do not edit this part. 
