@@ -407,15 +407,15 @@ info about your den, like your territory, your king's stats, etc.
 .inner-table .right is used by the boxes next to the king's info, that displays the actual info. */
  
 .table .left {
-background: #FEFFFF;
+background: #DFDFDF;
 border-radius: 0px !important; }
 
 .inner-table .left {
-background: #FEFFFF !important;
+background: #DFDFDF !important;
 border-radius: 0px !important;  }
 
 .inner-table .right {
-background: #FEFFFF !important;
+background: #DFDFDF !important;
 border-radius: 0px !important; 
 color: #EBA668 !important; } 
 
