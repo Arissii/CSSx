@@ -515,7 +515,7 @@ text-shadow: none !important; }
  
 .cave-grid,
 .mound-grid {
-background: #292728 !important;
+background: rgba(176, 175, 175, 0.33) !important;
 color: #EBA668 !important;
 border: none !important;
 border-radius: 0px !important; }
