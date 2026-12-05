@@ -579,9 +579,11 @@ Please do not remove credit
 */
  
 /* KING DYNASTY */
+/*
 img[src$="ancestors.jpg"] {
     content:url('https://static.lioden.com/images/items/Other/app_mandarinmarks.png')!important;
     width:120px!important; }
+*/
  
 /* PRIDE DYNASTY */
 img[src$="ancestorsfem.png"] {
