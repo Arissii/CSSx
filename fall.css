@@ -614,10 +614,10 @@ table#pride.table .xsmall just puts the lion subtext back to its regular size, s
 .xsmalls earlier when fixing FAPA. you can remove this if you want the bigger text. */
 
 .featured-lion {
-background: #292728 !important;
-color: #EBA668 !important;
-border: none !important;
-border-radius: 0px !important;
+background: #HEX !important;
+color: #000000 !important;
+border: #000000 !important;
+border-radius: 5px !important;
 padding: 0;
 margin: 0 auto;
 max-width: 640px;
@@ -800,7 +800,7 @@ or fill out both i can't stop you but it'll be a clusterfuck */
 .member-online {
     background: #HEX;
     content:url('none')!important;
-	border-radius: 0px;
+	border-radius: 5px;
     width:40px!important;
     height:40px;
 	margin:-10px;
@@ -810,7 +810,7 @@ or fill out both i can't stop you but it'll be a clusterfuck */
 .member-offline {
     background: #HEX;
     content:url('none')!important;
-	border-radius: 0px;
+	border-radius: 5px;
     width:40px!important;
     height:40px;
 	margin:-10px;
