@@ -808,7 +808,7 @@ or fill out both i can't stop you but it'll be a clusterfuck */
 
 /* MEMBER ONLINE */
 .member-online {
-    background: #FEFFFF;
+    background: #HEX;
     content:url('none')!important;
 	border-radius: 0px;
     width:40px!important;
@@ -818,7 +818,7 @@ or fill out both i can't stop you but it'll be a clusterfuck */
 	
 /* MEMBER OFFLINE */
 .member-offline {
-    background: #292728;
+    background: #HEX;
     content:url('none')!important;
 	border-radius: 0px;
     width:40px!important;
