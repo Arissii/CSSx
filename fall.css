@@ -286,7 +286,7 @@ width: 24px !important; }
 
 button#label_currentChannel {
 border: none !important;
-background: #292728 !important; }
+background: #FEFFFF !important; }
 
 div#chatMessageContainer {
 border: none !important; }
@@ -407,15 +407,15 @@ info about your den, like your territory, your king's stats, etc.
 .inner-table .right is used by the boxes next to the king's info, that displays the actual info. */
  
 .table .left {
-background: #292728;
+background: #FEFFFF;
 border-radius: 0px !important; }
 
 .inner-table .left {
-background: #292728 !important;
+background: #FEFFFF !important;
 border-radius: 0px !important;  }
 
 .inner-table .right {
-background: #292728 !important;
+background: #FEFFFF !important;
 border-radius: 0px !important; 
 color: #EBA668 !important; } 
 
