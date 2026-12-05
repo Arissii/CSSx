@@ -579,11 +579,9 @@ Please do not remove credit
 */
  
 /* KING DYNASTY */
-/*
 img[src$="ancestors.jpg"] {
-    content:url('https://static.lioden.com/images/items/Other/app_mandarinmarks.png')!important;
+    content:url('link')!important;
     width:120px!important; }
-*/
  
 /* PRIDE DYNASTY */
 img[src$="ancestorsfem.png"] {
@@ -592,12 +590,12 @@ img[src$="ancestorsfem.png"] {
  
 /* ACHIEVMENTS */
 img[src$="achievements.jpg"] {
-    content:url('https://static.lioden.com/images/items/Other/app_mandarinmarks.png')!important;
+    content:url('link')!important;
     width:185px!important; }
  
 /* SHOWCASE */
 img[src$="showcase/banner.png"] {
-    content:url('https://static.lioden.com/images/items/Other/app_mandarinmarks.png')!important;
+    content:url('link')!important;
     width:185px!important; }
 
 
