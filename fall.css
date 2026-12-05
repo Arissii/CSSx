@@ -252,7 +252,7 @@ to the colors you put here.
 Bars will also inherit the border-radius value from this one, so it's
 not needed to specify border-radius for all bars. */
 .progress-bar {
-background: #EBA668 !important; 
+background: #FEFFFF !important; 
 border-radius: 0px !important; }
 
 /* ENERGY */ .progress-bar-warning { 
@@ -273,7 +273,7 @@ color: #292728 !important; }
 .progress {
 background:  #7C512C;
 color: #FEFFFF !important;
-border-radius: 0px !important;  }
+border-radius: 5px !important;  }
 
 /* Icon Replacement - Warning
 used only for starving kings and last day of events */
