@@ -461,28 +461,16 @@ width: 75px;
 height: 75px; }
 
 /* If you want all your caves to have the same image, use this */
-/*
+
 div.cave-grid>img[src$="cavedefault.jpg"] {
-content: url('https://static.lioden.com/images/items/Other/app_gregariousmarks.png')!important;
+content: url('https://static.lioden.com/images/items/Other/app_reindeer_marks.png')!important;
 width: 75px;
 height: 75px; }
-*/
+
 
 /* If you want each of your caves to have different pictures, use these, otherwise,
 delete, make sure to fill in the 'CAVEID' section */
 
-a[href$="CAVEID"]>div.cave-grid>img {
-content: url('https://static.lioden.com/images/items/Other/app_reindeer_marks.png')!important;
-width: 258px !important;
-height: auto !important; }
-a[href$="CAVEID"]>div.cave-grid>img {
-content: url('https://static.lioden.com/images/items/Other/app_reindeer_marks.png')!important; 
-width: 258px !important;
-height: auto !important; }
-a[href$="CAVEID"]>div.cave-grid>img {
-content: url('https://static.lioden.com/images/items/Other/app_reindeer_marks.png')!important;
-width: 258px !important;
-height: auto !important; }
 
 /* This changes the image of each respective icon
 delete the width and height sections if you're using images that are 120 x 60*/
