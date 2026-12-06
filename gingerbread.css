@@ -458,14 +458,14 @@ you can copy and paste for more caves or mounds than what's provided
 
 /* This makes ALL cave images, including nesting, unsorted, etc., be the same thing */
 
-/*
+
 div.cave-grid>img {
-content: url('https://static.lioden.com/images/items/Amusement/nestingbundle.png')!important;
+content: url('https://static.lioden.com/images/items/Other/app_reindeer_marks.png')!important;
 width: 75px;
 height: 75px; }
 
 /* If you want all your caves to have the same image, use this */
-
+/*
 div.cave-grid>img[src$="cavedefault.jpg"] {
 content: url('https://static.lioden.com/images/items/Other/app_reindeer_marks.png')!important;
 width: 75px;
@@ -496,13 +496,13 @@ div.mound-grid>img[src$="beetleunsorted.png"] {
 content:url('https://static.lioden.com/images/items/Other/app_corona_marks.png') !important;
 background-size: cover;
 width: 100%;
-height: auto; } 
+height: 75px; } 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
 content:url('https://static.lioden.com/images/items/Other/app_corona_marks.png') !important;
 background-size: cover;
 width: 100%;
-height: auto; } 
+height: 75px; } 
 
 /* Use this for specific mounds to be different images, just copy/paste */
 /*
