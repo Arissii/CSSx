@@ -302,7 +302,7 @@ border: none !important; }
 paste the code for each option*/ 
 
 .s-chat-message:nth-child(even) {
-background: #7C512C !important;
+background: #C89365 !important;
 border: none !important; }
 .s-chat-message:nth-child(odd) {
 background: #BC7B43 !important;
