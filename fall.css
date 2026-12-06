@@ -38,7 +38,7 @@ box-shadow - a shadow behind the element itself. you usually want this set to no
  
 /* FONTS - Import from Google Fonts */
  
-@import url('@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Share+Tech&display=swap');');
+@import url('@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Share+Tech&display=swap') ;
  
 body {font-family: "Cinzel Decorative", serif;}
  
@@ -828,7 +828,7 @@ DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
 /* CREDIT - no touchy this part, the code will work just fine */
  
 .breadcrumb::after {
-content: "css template by katie (#106445) & jester (#187561) | edited by Arissi (#522711)" ;
+content: "template by katie(#106445) & jester(#187561)|edited by Arissi(#522711)" ;
 color: #HEX;
 position: absolute;
 right: 13%;
