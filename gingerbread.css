@@ -73,7 +73,7 @@ H2 is not used anywhere in the default look unless you want to use it.
 H3 is used in the side bar (above the energy panel, achievement panel, etc. */
  
 h1 {
-color: #FEFFFF !important;
+color: #472719 !important;
 font-size: 64px;
 text-align: center !important;}
 
@@ -101,7 +101,7 @@ color: #0B0A08 !important; }
 You can make it a solid color by either using a HEX code, or by setting the final number in RGBA to 1.0 */
    
 .container.main {
-background: rgba(227, 227, 227, 0.439);
+background: rgba(227, 227, 227, 0.569);
 border: none;
 box-shadow: none;
 border-radius: 5px; }
@@ -126,7 +126,7 @@ background: #F4EAE9 !important;
 color: #0B0A08 !important; }
  
 .navbar {
-background: #E3CFC6 !important;
+background: #F4EAE9 !important;
 color: #0B0A08 !important;
 border: none !important;
 border-radius: 5px !important; }
@@ -169,22 +169,22 @@ and danger the same color for best results
 (quick notice maybe? more research)*/
  
 .alert {
-background: #FEFFFF !important;
+background: #E3CFC6 !important;
 color: #0B0A08 !important;
 border: none !important;
 border-radius: 2px !important;
 box-shadow: 10px 10px 2px white;
 text-align: center !important;  }
 .alert-warning {
-background: #FEFFFF !important;
+background: #E3CFC6 !important;
 color: #0B0A08 !important;
 box-shadow: 10px 10px 2px white;}
 .alert-danger {
-background: #FEFFFF !important;
+background: #E3CFC6 !important;
 color: #0B0A08 !important;
 box-shadow: 10px 10px 2px white;}
 .alert-success {
-background: #FEFFFF !important;
+background: #E3CFC6 !important;
 color: #0B0A08 !important;
 box-shadow: 10px 10px 2px white;}
  
@@ -313,7 +313,7 @@ color: #0B0A08 !important; }
 
 .s-chat-sidebar #fraChatChannelMenu,
 button.channelSwitcher, button.channelSwitcher.active {
-    background: #C16D48 !important;
+    background: #FEFFFF !important;
     color: #0B0A08 !important;
 border: none !important;
 border-radius: 5px !important;
@@ -346,13 +346,13 @@ div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
 view breeding requests, view user log, and view attack history buttons */
  
 .feature {
-background: #C16D48 !important;
+background: #DDC5BB !important;
 color: #0B0A08 !important;
 border: 4px double #HEX !important;
 border-radius: 4px !important;  }
 
 div.left {
-background: #C16D48 !important;
+background: #DDC5BB !important;
 color: #0B0A08 !important;
 border: #472719 !important;
 border-radius: 4px !important; }
