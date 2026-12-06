@@ -207,14 +207,14 @@ border-radius: 4px !important;
 color: #0B0A08 !important;}
 	
 .comment {     
-background: #E3CFC6 !important;
+background: #hex !important;
 border: none !important;
 border-bottom: none !important;
 border-radius: 0px !important;
-color: #0B0A08 !important;
+color: #hex !important;
 text-align: center !important;}
 .text-muted { 
-color: #0B0A08 !important; }
+color: #hex !important; }
 
 input.bad {
 background: #C16D48 !important;
@@ -495,13 +495,13 @@ height: 75px; }
 div.mound-grid>img[src$="beetleunsorted.png"] {
 content:url('https://static.lioden.com/images/items/Other/app_corona_marks.png') !important;
 background-size: cover;
-width: 100%;
+width: 75px;
 height: 75px; } 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
 content:url('https://static.lioden.com/images/items/Other/app_corona_marks.png') !important;
 background-size: cover;
-width: 100%;
+width: 75px;
 height: 75px; } 
 
 /* Use this for specific mounds to be different images, just copy/paste */
