@@ -295,7 +295,7 @@ border: none !important; }
 
 .s-chat-message__pinned {
 background-color: #FEFFFF !important;
-color: #292728 !important;
+color: ##ECDACA !important;
 border: none !important; }
 
 /* Odd will show at the TOP of chat, even will show every other message under it. If you want both colors the same, just copy and
@@ -305,7 +305,7 @@ paste the code for each option*/
 background: #7C512C !important;
 border: none !important; }
 .s-chat-message:nth-child(odd) {
-background: #7C512C !important;
+background: ##BC7B43 !important;
 border: none !important; }
 
 .s-chat-message_timestamp {
