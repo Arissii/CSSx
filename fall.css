@@ -562,13 +562,13 @@ width: 75px;
 height: 75px; }
 
 a[href$="unsorted-beetles.php?id=USERID"] img {
-content:url('link') !important;
+content:url('https://static.lioden.com/images/items/Other/app_kimanmarks.png') !important;
 background-size: cover;
 width: 100%;
 height: auto; } 
 
 a[href$="mound.php?id=MOUNDID"] img {
-content:url('link') !important;
+content:url('https://static.lioden.com/images/items/Other/app_kimanmarks.png') !important;
 background-size: cover;
 width: 100%;
 height: auto; } 
