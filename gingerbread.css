@@ -73,7 +73,7 @@ H2 is not used anywhere in the default look unless you want to use it.
 H3 is used in the side bar (above the energy panel, achievement panel, etc. */
  
 h1 {
-color: #472719 !important;
+color: #FEFFFF !important;
 font-size: 64px;
 text-align: center !important;}
 
@@ -173,16 +173,20 @@ background: #C16D48 !important;
 color: #0B0A08 !important;
 border: none !important;
 border-radius: 2px !important;
+box-shadow: 10px 10px 2px white;
 text-align: center !important;  }
 .alert-warning {
 background: #C16D48 !important;
-color: #0B0A08 !important;}
+color: #0B0A08 !important;
+box-shadow: 10px 10px 2px white;}
 .alert-danger {
 background: #C16D48 !important;
-color: #0B0A08 !important;}
+color: #0B0A08 !important;
+box-shadow: 10px 10px 2px white;}
 .alert-success {
 background: #C16D48 !important;
-color: #0B0A08 !important;}
+color: #0B0A08 !important;
+box-shadow: 10px 10px 2px white;}
  
 
 /*COMMENT BOX 
@@ -474,6 +478,7 @@ delete, make sure to fill in the 'CAVEID' section */
 
 /* This changes the image of each respective icon
 delete the width and height sections if you're using images that are 120 x 60*/
+/*
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
 content: url('https://static.lioden.com/images/items/Other/app_reindeer_base.png')!important;
 width: 75px;
