@@ -455,20 +455,20 @@ you can copy and paste for more caves or mounds than what's provided
 /* This makes ALL cave images, including nesting, unsorted, etc., be the same thing */
 
 div.cave-grid>img {
-content: url('https://static.lioden.com/images/items/Amusement/nestingbundle.png')!important;
+content: url('https://static.lioden.com/images/items/Other/app_marks_omen.png')!important;
 width: 75px;
 height: 75px; }
 
 /* If you want all your caves to have the same image, use this */
 
 div.cave-grid>img[src$="cavedefault.jpg"] {
-content: url('https://static.lioden.com/images/items/Other/app_gregariousmarks.png')!important;
+content: url('https://static.lioden.com/images/items/Other/app_marks_omen.png')!important;
 width: 75px;
 height: 75px; }
 
 /* If you want each of your caves to have different pictures, use these, otherwise,
 delete, make sure to fill in the 'CAVEID' section */
-
+/*
 a[href$="CAVEID"]>div.cave-grid>img {
 content: url('IMG LINK')!important;
 width: 258px !important;
@@ -484,6 +484,7 @@ height: auto !important; }
 
 /* This changes the image of each respective icon
 delete the width and height sections if you're using images that are 120 x 60*/
+/*
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
 content: url('IMG LINK')!important;
 width: 75px;
@@ -498,19 +499,19 @@ height: 75px; }
 /* This changes unsorted beetle icon */
 
 div.mound-grid>img[src$="beetleunsorted.png"] {
-content:url('LINK') !important;
+content:url('https://static.lioden.com/images/items/Other/fuschiaflower.png') !important;
 background-size: cover;
-width: 100%;
-height: auto; } 
+width: 75px;
+height: 75px; } 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
-content:url('LINK') !important;
+content:url('https://static.lioden.com/images/items/Other/fuschiaflower.png') !important;
 background-size: cover;
-width: 100%;
-height: auto; } 
+width: 75px;
+height: 75px; } 
 
 /* Use this for specific mounds to be different images, just copy/paste */
-
+/*
 a[href$="mound.php?id=MOUNDID"] img {
 content:url('IMG LINK') !important;
 background-size: cover;
@@ -530,10 +531,10 @@ table#pride.table .xsmall just puts the lion subtext back to its regular size, s
 .xsmalls earlier when fixing FAPA. you can remove this if you want the bigger text. */
 
 .featured-lion {
-background: #HEX !important;
-color: #HEX !important;
+background: rgba(248, 182, 166, 0.3) !important;
+color: #F2F2F2 !important;
 border: none !important;
-border-radius: 0px !important;
+border-radius: 8px !important;
 padding: 0;
 margin: 0 auto;
 max-width: 640px;
@@ -544,7 +545,7 @@ img[src*="cave/default"] {
 content: url('IMG LINK') !important;}
 
 table#pride.table, table#pride.table a, table#pride.table a:visited {
-color: #HEX !important; }
+color: #F2F2F2 !important; }
 
 table#pride.table .xsmall
 {font-size: 12px !important;}
@@ -629,11 +630,21 @@ height: 250px; }
 /* IF YOU WANT A CUSTOM CURSOR GO TO https://www.cursors-4u.com/
 AND COPY AND PASTE THE PROVIDED CODE ONCE YOU CLICK THE GET HTML/CSS CODE BUTTON
 DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
+
+/* GOLD BEETLE */
+img[src$="gold.png"] {
+    content:url('https://static.lioden.com/images/layout/icon_axion.png')!important;
+    width:20px!important; }
+ 
+/* SILVER BEETLE */
+img[src$="silver.png"] {
+    content:url('https://static.lioden.com/images/layout/HeartShell.png')!important;
+    width:20px!important; }
 	
 /* CREDIT - no touchy this part, the code will work just fine */
  
 .breadcrumb::after {
-content: "css template by katie (#106445) & jester (#187561)";
+content: "template by katie(#106445) & jester(#187561)|edit by Arissi(522711)";
 color: #HEX;
 position: absolute;
 right: 15%;
