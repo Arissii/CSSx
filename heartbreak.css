@@ -131,8 +131,8 @@ border: none !important;
 border-radius: 8px !important; }
 
 .navbar li a:hover {
-background: #E69A9A !important;
-color: #F8B6A6 !important; }
+background: #30252D !important;
+color: #FEFFFF !important; }
 
 /* This is mobile collapable navbar color changes.
 toggle is the button that opens the navbar
@@ -230,7 +230,7 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
  
 .panel {
-background: rgba(48, 37, 45, 0.7) !important;
+background: #30252D !important;
 color: #F2F2F2 !important;
 border: none !important;
 border-radius: 8px !important;
