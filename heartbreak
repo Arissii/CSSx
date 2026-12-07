@@ -28,7 +28,7 @@ Atticus (#198107) */
  
 /* FONTS - Import from Google Fonts */
  
-@import url('FONT LINK');
+@import url('link');
  
 body {font-family: INPUT HERE;}
  
@@ -43,13 +43,13 @@ BUT I recommend repeating patterns rather than full images. */
  
 @media screen and (min-width: 601px) { 
 body {
-background: url('IMG LINK') center center fixed;
+background: url('https://imgur.com/7qfmuPN') center center fixed;
 background-size: 100%;
 color: #HEX; } }
 
 @media screen and (max-width: 600px){
 body {
-background: #HEX;
+background: url('https://imgur.com/7qfmuPN') center center fixed;
 background-size: cover;
 color: #HEX; } }
 
