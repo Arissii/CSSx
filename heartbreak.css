@@ -115,24 +115,24 @@ and how many days a lioness has left until heat in caves
 .navbar li a:hover affects when you hover over a section of your navbar  */
  
 .topbar {
-background: #E69A9A !important;
-color: #HEX !important;
+background: #30252D !important;
+color: #F2F2F2 !important;
 border: none !important;
-border-radius: 0px !important;  }
+border-radius: 8px !important;  }
 
 .badge {
-background: #E69A9A !important;
-color: #HEX !important; }
+background: #30252D !important;
+color: #F2F2F2 !important; }
  
 .navbar {
-background: #E69A9A !important;
-color: #HEX !important;
+background: #30252D !important;
+color: #F2F2F2 !important;
 border: none !important;
-border-radius: 0px !important; }
+border-radius: 8px !important; }
 
 .navbar li a:hover {
-background: #HEX !important;
-color: #e4a574 !important; }
+background: #E69A9A !important;
+color: #F8B6A6 !important; }
 
 /* This is mobile collapable navbar color changes.
 toggle is the button that opens the navbar
@@ -152,12 +152,12 @@ border-top: none !important; }
 /* Bookmark Bar - aka breadcrumb, this is where your link path is shown */
 
 .breadcrumb {
-background: #HEX !important;
-color: #HEX !important;
+background: #9D8099 !important;
+color: #F2F2F2 !important;
 border: none !important;
-border-radius: 0px !important;} 
+border-radius: 8px !important;} 
 .breadcrumb .active {
-color: #HEX; }
+color: #F2F2F2; }
  
 /* ALERTS 
 .alert is all alerts, only set this one if you want all alerts to be the same color
@@ -168,10 +168,10 @@ and danger the same color for best results
 (quick notice maybe? more research)*/
  
 .alert {
-background: #HEX !important;
-color: #HEX !important;
+background: #9D8099 !important;
+color: #F2F2F2 !important;
 border: none !important;
-border-radius: 0px !important;
+border-radius: 6px !important;
 text-align: center !important;  }
 .alert-warning {
 background: #HEX !important;
@@ -196,26 +196,26 @@ If you want the flippy floppy colors, where one is a little darker than the othe
 */
 
 div#commentBox {
-background: #HEX !important;
+background: #E69A9A !important;
 border: none !important;
-border-radius: 0px !important;
-color: #HEX !important;}
+border-radius: 8px !important;
+color: #F2F2F2 !important;}
 	
 .comment {     
 background: #HEX !important;
 border: none !important;
 border-bottom: none !important;
 border-radius: 0px !important;
-color: #HEX !important;
+color: #F2F2F2 !important;
 text-align: center !important;}
 .text-muted { 
-color: #HEX !important; }
+color: #F2F2F2 !important; }
 
 input.bad {
-background: #HEX !important;
-color: #HEX !important;}
+background: #E69A9A !important;
+color: #F2F2F2 !important;}
 input.bad a {
-color: #HEX !important; }
+color: #F2F2F2 !important; }
 
 table#player.table hr {
 display: none !important; }
