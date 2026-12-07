@@ -28,13 +28,12 @@ Atticus (#198107) */
  
 /* FONTS - Import from Google Fonts */
  
-@import url('link');
- 
+@import url('https://fonts.googleapis.com/css2?family=Chewy&display=swap');
 body {font-family: INPUT HERE;}
  
-.topbar {font-family: INPUT HERE;}
+.topbar {font-family: "Chewy", system-ui;}
  
-.navbar {font-family: INPUT HERE;}
+.navbar {font-family: "Chewy", system-ui;}
 
 /* BACKGROUNDS 
 The first one is for PC, the second is for mobile. You can also use an image in the second one
@@ -73,16 +72,16 @@ H2 is not used anywhere in the default look unless you want to use it.
 H3 is used in the side bar (above the energy panel, achievement panel, etc. */
  
 h1 {
-color: #HEX !important;
+color: #F2F2F2 !important;
 font-size: 64px;
 text-align: center !important;}
 
 h2 {
-color: #HEX !important;
+color: #F2F2F2 !important;
 font-size: 24px;}
 
 h3 {
-color: #HEX !important;
+color: #F2F2F2 !important;
 font-size: 18px;}
  
 /* LINKS
@@ -91,11 +90,11 @@ Plan accordingly. */
  
 a:link,
 a:visited {
-color: #HEX !important;
+color: #F2F2F2 !important;
 background: none !important; }
    
 a:hover {
-color: #HEX !important; }
+color: #FEFFFF !important; }
  
 /* MAIN PANEL - The panel in front of your background image. Usually a solid color on Lioden.
 You can make it a solid color by either using a HEX code, or by setting the final number in RGBA to 1.0 */
@@ -104,7 +103,7 @@ You can make it a solid color by either using a HEX code, or by setting the fina
 background: rgba(55, 58, 39, 0.0);
 border: none;
 box-shadow: none;
-border-radius: 5px; }
+border-radius: 8px; }
 .col-md-9 {
 background: none; } 
  
@@ -116,17 +115,17 @@ and how many days a lioness has left until heat in caves
 .navbar li a:hover affects when you hover over a section of your navbar  */
  
 .topbar {
-background: #HEX !important;
+background: #E69A9A !important;
 color: #HEX !important;
 border: none !important;
 border-radius: 0px !important;  }
 
 .badge {
-background: #HEX !important;
+background: #E69A9A !important;
 color: #HEX !important; }
  
 .navbar {
-background: #HEX !important;
+background: #E69A9A !important;
 color: #HEX !important;
 border: none !important;
 border-radius: 0px !important; }
