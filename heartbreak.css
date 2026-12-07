@@ -377,9 +377,6 @@ color: #F2F2F2 !important;
 border: none !important;
 border-radius: 8px !important; }
 
-.th {
-color: #F2F2F2 !important; }
-
 /* table.left will be used by the sections on the left of the edit your details panel once open
 .inner-table .left is used by the table that displays the names of the sections of
 info about your den, like your territory, your king's stats, etc. 
@@ -432,17 +429,17 @@ a.btn.btn-default.button {
 background: rgba(48, 37, 45, 1) !important;
 border: none !important;
 border-radius: 0px !important;
-color: #HEX !important;
+color: #FEFFFF !important;
 text-shadow: none !important; }
  
 /* CAVE NAMES - changes the color of of where cave names are displayed */
  
 .cave-grid,
 .mound-grid {
-background: #HEX !important;
-color: #HEX !important;
+background: rgba(48, 37, 45, 0.7) !important;
+color: #FEFFFF !important;
 border: none !important;
-border-radius: 0px !important; }
+border-radius: 8px !important; }
 
 /* CAVE & MOUND COVERS
 width: 240
@@ -459,7 +456,6 @@ you can copy and paste for more caves or mounds than what's provided
 
 div.cave-grid>img {
 content: url('https://static.lioden.com/images/items/Other/app_marks_omen.png')!important;
-background: rgba(48, 37, 45, 0.0) !important;
 width: 75px;
 height: 75px; }
 
