@@ -38,7 +38,7 @@ box-shadow - a shadow behind the element itself. you usually want this set to no
  
 /* FONTS - Import from Google Fonts */
  
-@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Share+Tech&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Boogaloo&family=Oswald:wght@200..700&family=Patrick+Hand&display=swap');
  
 body {font-family: "Cinzel Decorative", serif;}
  
