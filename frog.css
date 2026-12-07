@@ -101,7 +101,7 @@ color: #C5FFB8 !important; }
 You can make it a solid color by either using a HEX code, or by setting the final number in RGBA to 1.0 */
    
 .container.main {
-background: rgba(5, 26, 0, 0.4);
+background: rgba(5, 26, 0, 0.2);
 border: none;
 box-shadow: none;
 border-radius: 8px; }
@@ -203,14 +203,14 @@ border-radius: 8px !important;
 color: #FEFFFF !important;}
 	
 .comment {     
-background: #051A00 !important;
+background: #hex !important;
 border: none !important;
 border-bottom: none !important;
 border-radius: 2px !important;
-color: #F6FFF4 !important;
+color: #hex !important;
 text-align: center !important;}
 .text-muted { 
-color: #F6FFF4 !important; }
+color: #hex !important; }
 
 input.bad {
 background: #EAFFE5 !important;
@@ -391,7 +391,7 @@ background: rgba(5, 26, 0, 0.4) !important;
 border-radius: 4px !important;  }
 
 .inner-table .right {
-background: #rgba(247, 255, 245, 0.659) !important;
+background: #rgba(240, 255, 237, 0.231) !important;
 border-radius: 6px !important; 
 color: #F6FFF4 !important; } 
 
