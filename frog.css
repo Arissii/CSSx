@@ -200,7 +200,7 @@ div#commentBox {
 background: #0D4700 !important;
 border: none !important;
 border-radius: 8px !important;
-color: #F6FFF4 !important;}
+color: #FEFFFF !important;}
 	
 .comment {     
 background: #051A00 !important;
@@ -216,7 +216,7 @@ input.bad {
 background: #EAFFE5 !important;
 color: #F6FFF4 !important;}
 input.bad a {
-color: #F6FFF4 !important; }
+color: ##157500 !important; }
 
 table#player.table hr {
 display: none !important; }
