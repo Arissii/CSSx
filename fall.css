@@ -40,11 +40,11 @@ box-shadow - a shadow behind the element itself. you usually want this set to no
  
 @import url('https://fonts.googleapis.com/css2?family=Boogaloo&family=Oswald:wght@200..700&family=Patrick+Hand&display=swap');
  
-body {font-family: "Cinzel Decorative", serif;}
+body {font-family: "Patrick Hand", cursive;}
  
-.topbar {font-family: "Cinzel Decorative", serif;}
+.topbar {font-family: "Patrick Hand", cursive;}
  
-.navbar {font-family: "Cinzel Decorative", serif;}
+.navbar {font-family: "Patrick Hand", cursive;}
 
 /* BACKGROUNDS 
 The first one is for PC, the second is for mobile. You can also use an image in the second one
