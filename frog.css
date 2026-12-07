@@ -387,7 +387,7 @@ background: rgba(5, 26, 0, 0.4);
 border-radius: 0px !important; }
 
 .inner-table .left {
-background: rgba(5, 26, 0, 0.4) !important;
+background: rgba(5, 26, 0, 0.1) !important;
 border-radius: 4px !important;  }
 
 .inner-table .right {
