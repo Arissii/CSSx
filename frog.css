@@ -275,49 +275,49 @@ s-chat-message_timestamp is the text that says how recently a message was posted
 */
  
 .s-chat-message:nth-child(even) {
-    background: #0D4700 !important;
+    background: rgba(247, 255, 245, 0.639) !important;
     border: none !important; }
 .s-chat-message:nth-child(odd) {
-background-color: #051A00 !important; }
+background-color: rgba(229, 255, 223, 0.639) !important; }
 .s-chat-message__pinned {
-    background: #157500 !important;
-    color: #F6FFF4 !important;
+    background: rgba(240, 255, 237, 0.749) !important;
+    color: #000000 !important;
     border: none !important; }
 .s-chat-message_timestamp {
-    color: #F6FFF4 !important; }
+    color: #000000 !important; }
 
 	#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
-		background-color: #157500 !important;
+		background-color: rgba(247, 255, 245, 0.639) !important;
 		border-left: 6px solid #157500 !important;
-		color: #F6FFF4 !important;
+		color: #000000 !important;
 		border-top-right-radius: 5px !important;
 		border-bottom-right-radius: 5px !important;
 	}
 .s-chat-message.s-chat-message_mention a, .s-chat-message.s-chat-message_mention a:visited {
-color: #F6FFF4 !important; }
+color: #000000 !important; }
    
 div#chatMessageContainer {
     border: none !important; }
 button#label_currentChannel {
-    background: #051A00 !important;
-    color: #F6FFF4 !important;
+    background: #F6FFF4 !important;
+    color: #000000 !important;
 border: none !important;
 border-radius: 5px !important; }
 
 div#lblCharacterCounter {
-color: #F6FFF4 !important; }
+color: #000000 !important; }
 
 .s-chat-sidebar #fraChatChannelMenu,
 button.channelSwitcher, button.channelSwitcher.active {
-    background: #0D4700 !important;
-    color: #F6FFF4 !important;
+    background: #F6FFF4 !important;
+    color: #000000 !important;
 border: none !important;
 border-radius: 5px !important;
 box-shadow: none !important; }
 
 
 #fra_chatContainer .channelMenu .channelSwitcher:hover {
-		background: #051A00;}
+		background: #F6FFF4;}
 html.nolayout {
 background: none !important; }
 
@@ -331,7 +331,7 @@ div.emoteList.active {
   box-shadow: none !important;
 }
 div.emoteList.active::before {
-background: #HEX
+background: #F6FFF4
 border-top: none !important;
 border: 1px solid #HEX !important; }
 
@@ -501,14 +501,14 @@ height: 75px; }
 div.mound-grid>img[src$="beetleunsorted.png"] {
 content:url('https://static.lioden.com/images/items/Other/stick.png') !important;
 background-size: cover;
-width: 100%;
-height: auto; } 
+width: 75px;
+height: 75px; } 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
 content:url('https://static.lioden.com/images/items/Other/stick.png') !important;
 background-size: cover;
-width: 100%;
-height: auto; } 
+width: 75px;
+height: 75px; } 
 
 /* Use this for specific mounds to be different images, just copy/paste */
 /*
