@@ -42,13 +42,13 @@ BUT I recommend repeating patterns rather than full images. */
  
 @media screen and (min-width: 601px) { 
 body {
-background: url('https://imgur.com/7qfmuPN') center center fixed;
+background: url('https://imgur.com/7qfmuPN.png') center center fixed;
 background-size: 100%;
 color: #HEX; } }
 
 @media screen and (max-width: 600px){
 body {
-background: url('https://imgur.com/7qfmuPN') center center fixed;
+background: url('https://imgur.com/7qfmuPN.png') center center fixed;
 background-size: cover;
 color: #HEX; } }
 
