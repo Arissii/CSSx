@@ -275,12 +275,12 @@ s-chat-message_timestamp is the text that says how recently a message was posted
 */
  
 .s-chat-message:nth-child(even) {
-    background: #HEX !important;
+    background: rgba(202, 186, 200, 0.6) !important;
     border: none !important; }
 .s-chat-message:nth-child(odd) {
-background-color: #HEX !important; }
+background-color: rgba(202, 186, 200, 0.7) !important; }
 .s-chat-message__pinned {
-    background: #HEX !important;
+    background: rgba(48, 37, 45, 0.9) !important;
     color: #HEX !important;
     border: none !important; }
 .s-chat-message_timestamp {
@@ -342,16 +342,16 @@ div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
 view breeding requests, view user log, and view attack history buttons */
  
 .feature {
-background: #HEX !important;
-color: #HEX !important;
+background: rgba(202, 186, 200, 1) !important;
+color: #F2F2F2 !important;
 border: 3px double #HEX !important;
-border-radius: 0px !important;  }
+border-radius: 8px !important;  }
 
 div.left {
-background: #HEX !important;
-color: #HEX !important;
+background: rgba(202, 186, 200, 1) !important;
+color: #F2F2F2 !important;
 border: none !important;
-border-radius: 0px !important; }
+border-radius: 8px !important; }
 
 .xsmall {
 font-size: 14px !important; }
@@ -372,10 +372,10 @@ th is every other header on your den, like sparring table, reclaim left lions,
 edit details, etc. */
 
 .top, .bottom, th {
-background: #HEX !important;
-color: #HEX !important;
+background: rgba(202, 186, 200, 1) !important;
+color: #F2F2F2 !important;
 border: none !important;
-border-radius: 0px !important; }
+border-radius: 8px !important; }
 
 /* table.left will be used by the sections on the left of the edit your details panel once open
 .inner-table .left is used by the table that displays the names of the sections of
@@ -383,12 +383,12 @@ info about your den, like your territory, your king's stats, etc.
 .inner-table .right is used by the boxes next to the king's info, that displays the actual info. */
  
 .table .left {
-background: #HEX;
-border-radius: 0px !important; }
+background: #30252D;
+border-radius: 2px !important; }
 
 .inner-table .left {
-background: #HEX !important;
-border-radius: 0px !important;  }
+background: rgba(202, 186, 200, 1) !important;
+border-radius: 8px !important;  }
 
 .inner-table .right {
 background: #HEX !important;
