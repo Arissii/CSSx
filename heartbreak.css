@@ -459,6 +459,7 @@ you can copy and paste for more caves or mounds than what's provided
 
 div.cave-grid>img {
 content: url('https://static.lioden.com/images/items/Other/app_marks_omen.png')!important;
+background: rgba(48, 37, 45, 0.0) !important;
 width: 75px;
 height: 75px; }
 
