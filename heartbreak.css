@@ -391,9 +391,9 @@ background: rgba(202, 186, 200, 1) !important;
 border-radius: 8px !important;  }
 
 .inner-table .right {
-background: #HEX !important;
-border-radius: 0px !important; 
-color: #HEX !important; } 
+background: rgba(48, 37, 45, 0.7) !important;
+border-radius: 8px !important; 
+color: #F2F2F2 !important; } 
 
 .right_odd {
 background: none !important; }
@@ -578,7 +578,7 @@ height: 250px; }
    
 .Box1 {
 float: left;
-background: #HEX !important;
+background: #000000 !important;
 color: #HEX !important;
 border: none !important;
 border-radius: 0px !important;
