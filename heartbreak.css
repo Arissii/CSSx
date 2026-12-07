@@ -29,7 +29,7 @@ Atticus (#198107) */
 /* FONTS - Import from Google Fonts */
  
 @import url('https://fonts.googleapis.com/css2?family=Chewy&display=swap');
-body {font-family: INPUT HERE;}
+body {font-family: "Chewy", system-ui;}
  
 .topbar {font-family: "Chewy", system-ui;}
  
@@ -230,10 +230,10 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
  
 .panel {
-background: #HEX !important;
-color: #HEX !important;
+background: rgba(248, 182, 166, 0.8) !important;
+color: #F2F2F2 !important;
 border: none !important;
-border-radius: 0px !important;
+border-radius: 8px !important;
 box-shadow: none !important;  }
    
 /*IMPRESSION / ALL PROGRESS Bars
@@ -242,8 +242,9 @@ to the colors you put here.
 Bars will also inherit the border-radius value from this one, so it's
 not needed to specify border-radius for all bars. */
 .progress-bar {
-background: #HEX !important; 
-border-radius: 0px !important; }
+background: #9D8099 !important; 
+border-radius: 2px !important;
+color: #F2F2F2 !important;}
 
 /* ENERGY */ .progress-bar-warning { 
 background: #HEX !important;
@@ -257,13 +258,13 @@ color: #HEX !important;}
 
 /* This is the text that reads Energy: X% */
 .progress div {
-color: #HEX !important; }
+color: #F2F2F2 !important; }
 
 /* This is the background of the progress bars, aka the empty part. */
 .progress {
-background:  #HEX;
-color: #HEX !important;
-border-radius: 0px !important;  }
+background:  #CABAC8;
+color: #9D8099 !important;
+border-radius: 2px !important;  }
  
 /* CHAT 
 i had to change this due to issues.
