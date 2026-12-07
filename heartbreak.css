@@ -196,7 +196,7 @@ If you want the flippy floppy colors, where one is a little darker than the othe
 */
 
 div#commentBox {
-background: #E69A9A !important;
+background: #30252D !important;
 border: none !important;
 border-radius: 8px !important;
 color: #F2F2F2 !important;}
@@ -230,7 +230,7 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
  
 .panel {
-background: rgba(248, 182, 166, 0.8) !important;
+background: rgba(48, 37, 45, 0.7) !important;
 color: #F2F2F2 !important;
 border: none !important;
 border-radius: 8px !important;
@@ -426,7 +426,7 @@ textarea, select, button.button, a.btn.btn-default.button {background: white !im
  
 input, textarea, select, button.button,
 a.btn.btn-default.button {
-background: #HEX !important;
+background: rgba(48, 37, 45, 1) !important;
 border: none !important;
 border-radius: 0px !important;
 color: #HEX !important;
