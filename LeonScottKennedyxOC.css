@@ -438,7 +438,7 @@ otherwise it can make your navbar look weird.
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 display: none;}
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
-content: url('IMG LINK'); }
+content: url('https://static.wikia.nocookie.net/residentevil/images/7/72/Umbrella-logo-bd.jpg/revision/latest?cb=20240320002415'); }
  
 /* TEXT BOXES & BUTTONS -
 all text boxes and buttons will be whatever color you put in here
@@ -528,8 +528,8 @@ height: 75px; }
 div.mound-grid>img[src$="beetleunsorted.png"] {
 content:url('https://i.postimg.cc/nhWW966p/images-steamusercontent-we.jpg') !important;
 background-size: cover;
-width: 260px;
-height: 90px;
+width: 130px;
+height: 92px;
 border: none !important;
 border-radius: 8px !important;} 
 /* this changes ALL beetle mounds to be the same image */
@@ -609,10 +609,10 @@ height: 250px; }
    
 .Box1 {
 float: left;
-background: #000000 !important;
-color: #HEX !important;
+background: #5B7E7A !important;
+color: #000000 !important;
 border: none !important;
-border-radius: 0px !important;
+border-radius: 8px !important;
 padding: 5px;
 float: left;
 height: 75px;
@@ -626,10 +626,10 @@ height: 250px; }
    
 .Box2 {
 float: right;
-background: #000000 !important;
-color: #HEX !important;
+background: #5B7E7A !important;
+color: #000000 !important;
 border: none !important;
-border-radius: 0px !important;
+border-radius: 8px !important;
 padding: 5px;
 float: right;
 height: 75px;
@@ -643,10 +643,10 @@ height: 250px; }
 	
 .Box3 {
 float: right;
-background: #000000 !important;
-color: #HEX !important;
+background: #5B7E7A !important;
+color: #000000 !important;
 border: none !important;
-border-radius: 0px !important;
+border-radius: 8px !important;
 padding: 5px;
 float: right;
 height: 75px;
@@ -664,19 +664,19 @@ DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
 
 /* GOLD BEETLE */
 img[src$="gold.png"] {
-    content:url('https://static.lioden.com/images/layout/icon_axion.png')!important;
+    content:url('https://static.lioden.com/images/icon_bone.png')!important;
     width:20px!important; }
  
 /* SILVER BEETLE */
 img[src$="silver.png"] {
-    content:url('https://static.lioden.com/images/layout/HeartShell.png')!important;
+    content:url('https://static.lioden.com/images/shards.png')!important;
     width:20px!important; }
 	
 /* CREDIT - no touchy this part, the code will work just fine */
  
 .breadcrumb::after {
 content: "template by katie(#106445) & jester(#187561) | edit by Arissi(522711)";
-color: #HEX;
+color: #000000;
 position: absolute;
 right: 15%;
 z-index: 100; }
