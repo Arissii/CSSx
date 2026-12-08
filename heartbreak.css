@@ -193,10 +193,10 @@ color: #HEX !important;}
     background-repeat: no-repeat !important;
     position: fixed;
     display: block;
-    height: 150px;
-    width: 150px;
+    height: 200px;
+    width: 200px;
     right: 10px;
-    bottom: -45px;
+    bottom: -40px;
     pointer-events:none;
     z-index: 100;}
 
