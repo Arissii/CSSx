@@ -196,7 +196,7 @@ color: #HEX !important;}
 /* PAGEDOLL */ 
 .container.main::after {
     background-image: url('https://static.wikia.nocookie.net/residentevil/images/1/1d/LeonRE2RemakeRender.png/revision/latest?cb=20240316223204.png');
-    background-size: 200% !important;
+    background-size: 100% !important;
     background-repeat: no-repeat !important;
     position: fixed;
     display: block;
