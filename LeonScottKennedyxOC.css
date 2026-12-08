@@ -478,16 +478,20 @@ you can copy and paste for more caves or mounds than what's provided
 /* This makes ALL cave images, including nesting, unsorted, etc., be the same thing */
 
 div.cave-grid>img {
-content: url('https://static.lioden.com/images/items/Other/app_marks_omen.png')!important;
-width: 75px;
-height: 75px; }
+content: url('https://i.postimg.cc/LXJ63Ksh/images-steamusercontent-q.jpg')!important;
+width: 100px;
+height: 75px;
+border: none !important;
+border-radius: 8px !important;}
 
 /* If you want all your caves to have the same image, use this */
 
 div.cave-grid>img[src$="cavedefault.jpg"] {
-content: url('https://static.lioden.com/images/items/Other/app_marks_omen.png')!important;
-width: 75px;
-height: 75px; }
+content: url('https://i.postimg.cc/LXJ63Ksh/images-steamusercontent-q.jpg')!important;
+width: 100px;
+height: 75px;
+border: none !important;
+border-radius: 8px !important;}
 
 /* If you want each of your caves to have different pictures, use these, otherwise,
 delete, make sure to fill in the 'CAVEID' section */
@@ -522,16 +526,20 @@ height: 75px; }
 /* This changes unsorted beetle icon */
 
 div.mound-grid>img[src$="beetleunsorted.png"] {
-content:url('https://static.lioden.com/images/items/Other/fuschiaflower.png') !important;
+content:url('https://i.postimg.cc/nhWW966p/images-steamusercontent-we.jpg') !important;
 background-size: cover;
 width: 75px;
-height: 75px; } 
+height: 100px;
+border: none !important;
+border-radius: 8px !important;} 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
-content:url('https://static.lioden.com/images/items/Other/fuschiaflower.png') !important;
+content:url('https://i.postimg.cc/nhWW966p/images-steamusercontent-we.jpg') !important;
 background-size: cover;
 width: 75px;
-height: 75px; } 
+height: 100px;
+border: none !important;
+border-radius: 8px !important;} 
 
 /* Use this for specific mounds to be different images, just copy/paste */
 /*
