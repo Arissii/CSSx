@@ -116,23 +116,23 @@ and how many days a lioness has left until heat in caves
  
 .topbar {
 background: #5B7E7A !important;
-color: #F2F2F2 !important;
+color: #121214 !important;
 border: none !important;
 border-radius: 8px !important;  }
 
 .badge {
 background: #5B7E7A !important;
-color: #F2F2F2 !important; }
+color: #121214 !important; }
  
 .navbar {
 background: #5B7E7A !important;
-color: #F2F2F2 !important;
+color: #121214 !important;
 border: none !important;
 border-radius: 8px !important; }
 
 .navbar li a:hover {
 background: #455F5C !important;
-color: #FEFFFF !important; }
+color: #000000 !important; }
 
 /* This is mobile collapable navbar color changes.
 toggle is the button that opens the navbar
@@ -168,8 +168,8 @@ and danger the same color for best results
 (quick notice maybe? more research)*/
  
 .alert {
-background: #9D8099 !important;
-color: #F2F2F2 !important;
+background: #5B7E7A !important;
+color: #121214 !important;
 border: none !important;
 border-radius: 6px !important;
 text-align: center !important;  }
@@ -219,26 +219,26 @@ If you want the flippy floppy colors, where one is a little darker than the othe
 */
 
 div#commentBox {
-background: rgba(48, 37, 45, 0.7) !important;
+background: #455F5C !important;
 border: none !important;
 border-radius: 8px !important;
-color: #F2F2F2 !important;}
+color: #121214 !important;}
 	
 .comment {     
 background: #HEX !important;
 border: none !important;
 border-bottom: none !important;
 border-radius: 0px !important;
-color: #F2F2F2 !important;
+color: #121214 !important;
 text-align: center !important;}
 .text-muted { 
-color: #F2F2F2 !important; }
+color: #121214 !important; }
 
 input.bad {
 background: #E69A9A !important;
-color: #F2F2F2 !important;}
+color: #121214 !important;}
 input.bad a {
-color: #F2F2F2 !important; }
+color: #121214 !important; }
 
 table#player.table hr {
 display: none !important; }
