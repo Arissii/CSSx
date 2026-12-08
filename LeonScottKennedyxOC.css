@@ -198,8 +198,8 @@ color: #HEX !important;}
     background-repeat: no-repeat !important;
     position: fixed;
     display: block;
-    height: 150px;
-    width: 150px;
+    height: 250px;
+    width: 250px;
     right: 6px;
     bottom: -38px;
     pointer-events:none;
