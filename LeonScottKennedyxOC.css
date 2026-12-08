@@ -455,7 +455,7 @@ input, textarea, select, button.button,
 a.btn.btn-default.button {
 background: rgba(18, 18, 20, 1) !important;
 border: none !important;
-border-radius: 0px !important;
+border-radius: 4px !important;
 color: #FEFFFF !important;
 text-shadow: none !important; }
  
