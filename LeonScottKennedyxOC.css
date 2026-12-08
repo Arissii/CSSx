@@ -679,7 +679,7 @@ img[src$="silver.png"] {
 /* CREDIT - no touchy this part, the code will work just fine */
  
 .breadcrumb::after {
-content: "template by katie(#106445) & jester(#187561) | edit by Arissi(522711)";
+content: "by Arissi(522711)";
 color: #000000;
 position: absolute;
 right: 15%;
