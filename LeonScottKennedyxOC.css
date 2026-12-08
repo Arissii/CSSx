@@ -117,7 +117,7 @@ and how many days a lioness has left until heat in caves
 .topbar {
 background: #334745 !important;
 color: #121214 !important;
-text-shadow:0.2px 0.2px 5px #fff, 0.2px 0.2px 5px #ccc;
+/* text-shadow:0.2px 0.2px 5px #fff, 0.2px 0.2px 5px #ccc; */
 border: none !important;
 border-radius: 8px !important;  }
 
@@ -668,7 +668,7 @@ DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
 
 /* GOLD BEETLE */
 img[src$="gold.png"] {
-    content:url('https://static.lioden.com/images/icon_bone.png')!important;
+    content:url('https://static.lioden.com/images/layout/HeartShell.png')!important;
     width:20px!important; }
  
 /* SILVER BEETLE */
