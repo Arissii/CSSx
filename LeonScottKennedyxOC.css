@@ -267,6 +267,7 @@ Bars will also inherit the border-radius value from this one, so it's
 not needed to specify border-radius for all bars. */
 .progress-bar {
 background: #DCDEDD !important; 
+background-image: url("https://www.transparenttextures.com/patterns/batthern.png");
 border-radius: 6px !important;
 color: #121214 !important;}
 
@@ -566,8 +567,8 @@ table#pride.table .xsmall just puts the lion subtext back to its regular size, s
 .xsmalls earlier when fixing FAPA. you can remove this if you want the bigger text. */
 
 .featured-lion {
-background: rgba(248, 182, 166, 0.3) !important;
-color: #F2F2F2 !important;
+background: rgba(18, 18, 20, 0.7) !important;
+color: #000000 !important;
 border: none !important;
 border-radius: 8px !important;
 padding: 0;
@@ -580,7 +581,7 @@ img[src*="cave/default"] {
 content: url('IMG LINK') !important;}
 
 table#pride.table, table#pride.table a, table#pride.table a:visited {
-color: #F2F2F2 !important; }
+color: #000000 !important; }
 
 table#pride.table .xsmall
 {font-size: 12px !important;}
