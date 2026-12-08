@@ -185,20 +185,7 @@ color: #HEX !important;}
 
 
 
-/* PAGEDOLL
-*/
-.container.main::after {
-    background-image: url('https://i.imgur.com/wGHAr5F.png');
-    background-size: 200% !important;
-    background-repeat: no-repeat !important;
-    position: fixed;
-    display: block;
-    height: 150px;
-    width: 150px;
-    right: 10px;
-    bottom: -45px;
-    pointer-events:none;
-    z-index: 100;}
+
 
 
 /*COMMENT BOX 
