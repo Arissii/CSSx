@@ -479,8 +479,8 @@ you can copy and paste for more caves or mounds than what's provided
 
 div.cave-grid>img {
 content: url('https://i.postimg.cc/LXJ63Ksh/images-steamusercontent-q.jpg')!important;
-width: 100px;
-height: 75px;
+width: 260px;
+height: 90px;
 border: none !important;
 border-radius: 8px !important;}
 
@@ -488,8 +488,8 @@ border-radius: 8px !important;}
 
 div.cave-grid>img[src$="cavedefault.jpg"] {
 content: url('https://i.postimg.cc/LXJ63Ksh/images-steamusercontent-q.jpg')!important;
-width: 100px;
-height: 75px;
+width: 260px;
+height: 90px;
 border: none !important;
 border-radius: 8px !important;}
 
@@ -528,16 +528,16 @@ height: 75px; }
 div.mound-grid>img[src$="beetleunsorted.png"] {
 content:url('https://i.postimg.cc/nhWW966p/images-steamusercontent-we.jpg') !important;
 background-size: cover;
-width: 75px;
-height: 100px;
+width: 260px;
+height: 90px;
 border: none !important;
 border-radius: 8px !important;} 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
 content:url('https://i.postimg.cc/nhWW966p/images-steamusercontent-we.jpg') !important;
 background-size: cover;
-width: 75px;
-height: 100px;
+width: 260px;
+height: 90px;
 border: none !important;
 border-radius: 8px !important;} 
 
