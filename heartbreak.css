@@ -213,7 +213,7 @@ If you want the flippy floppy colors, where one is a little darker than the othe
 */
 
 div#commentBox {
-background: #30252D !important;
+background: rgba(48, 37, 45, 0.7) !important;
 border: none !important;
 border-radius: 8px !important;
 color: #F2F2F2 !important;}
