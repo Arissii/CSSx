@@ -115,23 +115,23 @@ and how many days a lioness has left until heat in caves
 .navbar li a:hover affects when you hover over a section of your navbar  */
  
 .topbar {
-background: #30252D !important;
+background: #5B7E7A !important;
 color: #F2F2F2 !important;
 border: none !important;
 border-radius: 8px !important;  }
 
 .badge {
-background: #30252D !important;
+background: #5B7E7A !important;
 color: #F2F2F2 !important; }
  
 .navbar {
-background: #30252D !important;
+background: #5B7E7A !important;
 color: #F2F2F2 !important;
 border: none !important;
 border-radius: 8px !important; }
 
 .navbar li a:hover {
-background: #30252D !important;
+background: #455F5C !important;
 color: #FEFFFF !important; }
 
 /* This is mobile collapable navbar color changes.
@@ -152,12 +152,12 @@ border-top: none !important; }
 /* Bookmark Bar - aka breadcrumb, this is where your link path is shown */
 
 .breadcrumb {
-background: #9D8099 !important;
-color: #F2F2F2 !important;
+background: #DCDEDD !important;
+color: #000000 !important;
 border: none !important;
 border-radius: 8px !important;} 
 .breadcrumb .active {
-color: #F2F2F2; }
+color: #000000; }
  
 /* ALERTS 
 .alert is all alerts, only set this one if you want all alerts to be the same color
@@ -194,7 +194,7 @@ color: #HEX !important;}
 */
 .container.main::after {
     background-image: url('https://static.wikia.nocookie.net/residentevil/images/1/1d/LeonRE2RemakeRender.png/revision/latest?cb=20240316223204.png');
-    background-size: 100% !important;
+    background-size: 200% !important;
     background-repeat: no-repeat !important;
     position: fixed;
     display: block;
