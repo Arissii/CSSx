@@ -456,7 +456,7 @@ otherwise it can make your navbar look weird.
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 display: none;}
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
-content: url('https://static.wikia.nocookie.net/residentevil/images/7/72/Umbrella-logo-bd.jpg/revision/latest?cb=20240320002415'); }
+content: url('link'); }
  
 /* TEXT BOXES & BUTTONS -
 all text boxes and buttons will be whatever color you put in here
