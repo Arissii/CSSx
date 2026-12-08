@@ -661,10 +661,50 @@ transition: 1s }
 .Box3:hover {
 overflow-y: auto;
 height: 250px; }
-	
-/* IF YOU WANT A CUSTOM CURSOR GO TO https://www.cursors-4u.com/
-AND COPY AND PASTE THE PROVIDED CODE ONCE YOU CLICK THE GET HTML/CSS CODE BUTTON
-DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
+
+/* King Dynasty and stuff */
+
+
+/* Codes made by Pandora #144118 and Kat .:Red Lion of Voltron:. #94329 
+Codes may be edited, used in commissions or for personal use
+Please do not remove credit
+*/
+
+/* king dynasty */
+img[src$="den_ancestors.png"] {
+	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
+	width:185px!important;
+
+}
+
+/* pride dynasty */
+img[src$="ancestorsfem.png"] {
+	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
+	width:185px!important;
+
+}
+
+/* achievements */
+img[src$="den_achievements.png"] {
+	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
+	width:185px!important;
+
+}
+
+/* showcase */
+img[src$="den_showcase.png"] {
+	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
+	width:185px!important;
+
+}
+
+/* beetle book */
+img[src$="den_beetlebook.png"] {
+content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
+max-width:185px !important;
+}
+
+
 
 /* GOLD BEETLE */
 img[src$="gold.png"] {
@@ -677,6 +717,7 @@ img[src$="silver.png"] {
     width:20px!important; }
 	
 /* CREDIT - no touchy this part, the code will work just fine */
+/* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
  
 .breadcrumb::after {
 content: "by Arissi(522711)";
