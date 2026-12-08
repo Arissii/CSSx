@@ -193,7 +193,7 @@ color: #HEX !important;}
 
 
 
-/* PAGEDOLL
+/* PAGEDOLL */
 
 .container.main::after {
     background-image: url('https://static.wikia.nocookie.net/residentevil/images/1/1d/LeonRE2RemakeRender.png/revision/latest?cb=20240316223204.png');
@@ -204,26 +204,9 @@ color: #HEX !important;}
     height: 250px;
     width: 250px;
     right: 6px;
-    bottom: -38px;
+    bottom: -28px;
     pointer-events:none;
     z-index: 100;}
-*/
-
-<style>
-    #content {
-        position: relative;
-    }
-    #content img {
-        position: absolute;
-        top: 16px;
-        right: 706px;
-    }
-</style>
-
-<div id="content">
-    <img src="https://static.wikia.nocookie.net/residentevil/images/1/1d/LeonRE2RemakeRender.png/revision/latest?cb=20240316223204.png" class="ribbon" alt="" />
-    <div>some text...</div>
-</div>
 
 
 /*COMMENT BOX 
