@@ -673,35 +673,48 @@ Please do not remove credit
 /* king dynasty */
 img[src$="den_ancestors.png"] {
 	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
-	width:185px!important;
+	width: 260px;
+height: 90px;
+border: none !important;
+border-radius: 8px !important;
 
 }
 
 /* pride dynasty */
 img[src$="ancestorsfem.png"] {
 	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
-	width:185px!important;
-
+	width: 260px;
+height: 90px;
+border: none !important;
+border-radius: 8px !important;
 }
 
 /* achievements */
 img[src$="den_achievements.png"] {
 	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
-	width:185px!important;
+	width: 260px;
+height: 90px;
+border: none !important;
+border-radius: 8px !important;
 
 }
 
 /* showcase */
 img[src$="den_showcase.png"] {
 	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
-	width:185px!important;
-
+	width: 260px;
+height: 90px;
+border: none !important;
+border-radius: 8px !important;
 }
 
 /* beetle book */
 img[src$="den_beetlebook.png"] {
 content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
-max-width:185px !important;
+width: 260px;
+height: 90px;
+border: none !important;
+border-radius: 8px !important;
 }
 
 
