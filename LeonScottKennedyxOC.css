@@ -1,4 +1,7 @@
-/* jester (#187561) and katie's free css template (#106445) -
+/* This is CSS is based off mostly off of jaster and katie's css, but I've (Arissi #522711) also modified it a lot so it doesnt feel right to credit it all to them
+They are the ones that made the skeleton, so huge kudos tho them either way! ->
+
+jester (#187561) and katie's free css template (#106445) -
 made based off of katie's v2 free css template / should be considered v3
 
 NOTE: THIS IS A SIMPLIFIED VERSION OF THE ORIGINAL TEMPLATE
@@ -24,7 +27,14 @@ tawny #251887
 Austin #43750 
 Bobcat (#79288)
 Tserin (#2230)
-Atticus (#198107) */
+Atticus (#198107)
++ in THIS case, Arissi (#522711)
+*/
+
+
+/* BORDERS 
+
+Solid Dotted Dashed Double Groove Ridge Inset Outset Hidden None  */
  
 /* FONTS - Import from Google Fonts */
  
@@ -363,6 +373,7 @@ border-top: none !important;
 border: 1px solid #HEX !important; }
 
 
+
 /* FAPA, KING DYNASTY, ETC.
 The .xsmall makes it where FAPA boxes are the same length.
 div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
@@ -371,7 +382,7 @@ view breeding requests, view user log, and view attack history buttons */
 .feature {
 background: rgba(220, 222, 221, 0.9) !important;
 color: #121214 !important;
-border: 3px double #000000 !important;
+border: 3px dashed #000000 !important;
 border-radius: 8px !important;  }
 
 div.left {
@@ -675,7 +686,7 @@ Please do not remove credit
 img[src$="den_ancestors.png"] {
 	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
 	width: 260px;
-height: 90px;
+height: 100px;
 border: none !important;
 border-radius: 8px !important;
 
