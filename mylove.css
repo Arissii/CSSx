@@ -286,20 +286,23 @@ margin-top: 10px !important; }
 These are the panels that contain the actual information
 on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
- /*
+
 .panel {
-background: #455F5C !important;
+background-image: url("https://imgur.com/fK7dq2B.png") !important;
 color: #121214 !important;
 border: none !important;
 border-radius: 8px !important;
 box-shadow: none !important;  }
-   */
+
+/* THIS IS FOR GIFS, USE background-image */
+/*
 .panel {
-background-image: url("https://imgur.com/4d90MRo.gif") !important;
+background-image: url("https://imgur.com/undefined") !important;
 color: #121214 !important;
 border: none !important;
 border-radius: 8px !important;
 box-shadow: none !important;  }
+*/
 
 /*IMPRESSION / ALL PROGRESS Bars
 Unless you color the progress bars below, all progress bars will default
