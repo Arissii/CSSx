@@ -421,9 +421,16 @@ font-size: 14px !important; }
 /* LION INFO 
 Table - the background behind your table. You can make this a solid color by replacing
 rgba(0, 0, 0, 0.0) with a HEX code, or by replacing the 0.0 with a 1.0 */
- 
+ /*
 .table {
 background: rgba(0, 0, 0, 0.0);
+border: none !important;
+border-collapse: separate;
+border-radius: 0px; }
+*/
+
+.table {
+background: url("https://imgur.com/4d90MRo.gif");
 border: none !important;
 border-collapse: separate;
 border-radius: 0px; }
