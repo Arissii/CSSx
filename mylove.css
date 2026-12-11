@@ -683,7 +683,7 @@ height: 250px; }
    
 .Box2 {
 float: right;
-background: url('https://i.postimg.cc/BnGn0KwB/images-steamusercontent.jpg') center center fixed !important;
+background: #hex !important;
 color: #000000 !important;
 border: none !important;
 border-radius: 8px !important;
