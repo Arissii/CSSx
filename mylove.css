@@ -295,7 +295,7 @@ border-radius: 8px !important;
 box-shadow: none !important;  }
    */
 .panel {
-background: url("https://imgur.com/4d90MRo.gif") !important;
+background-image: url("https://imgur.com/4d90MRo.gif") !important;
 color: #121214 !important;
 border: none !important;
 border-radius: 8px !important;
