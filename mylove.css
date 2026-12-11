@@ -211,7 +211,7 @@ color: #HEX !important;}
 
 
 
-/* PAGEDOLL */ 
+/* PAGEDOLL */ /*
 .container.main::after {
     background-image: url('https://static.wikia.nocookie.net/residentevil/images/1/1d/LeonRE2RemakeRender.png/revision/latest?cb=20240316223204.png');
     background-size: 100% !important;
@@ -224,6 +224,22 @@ color: #HEX !important;}
     bottom: -45px;
     pointer-events:none;
     z-index: 100;}
+*/
+/* pagedoll */
+.container.main::after {
+content: "";
+background-image: url('https://static.wikia.nocookie.net/residentevil/images/1/1d/LeonRE2RemakeRender.png/revision/latest?cb=20240316223204.png');
+background-size: cover;
+position: fixed;
+display: block;
+height:200px;
+width:200px;
+right: 10px;
+bottom: 0rem;
+z-index: 100;
+pointer-events:none;
+}
+
 
 
 /*COMMENT BOX 
