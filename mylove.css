@@ -702,7 +702,7 @@ height: 250px; }
 float: right;
 background: #5B7E7A !important;
 color: #000000 !important;
-border: none !important;
+border: ridge !important;
 border-radius: 8px !important;
 padding: 5px;
 float: right;
