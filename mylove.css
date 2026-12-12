@@ -541,7 +541,7 @@ you can copy and paste for more caves or mounds than what's provided
 /* This makes ALL cave images, including nesting, unsorted, etc., be the same thing */
 
 div.cave-grid>img {
-content: url('https://i.postimg.cc/LXJ63Ksh/images-steamusercontent-q.jpg')!important;
+content: url('https://imgur.com/4d90MRo.gif')!important;
 width: 260px;
 height: 90px;
 border: none !important;
@@ -550,7 +550,7 @@ border-radius: 8px !important;}
 /* If you want all your caves to have the same image, use this */
 
 div.cave-grid>img[src$="cavedefault.jpg"] {
-content: url('https://i.postimg.cc/LXJ63Ksh/images-steamusercontent-q.jpg')!important;
+content: url('https://imgur.com/4d90MRo.gif')!important;
 width: 260px;
 height: 90px;
 border: none !important;
@@ -589,7 +589,7 @@ height: 75px; }
 /* This changes unsorted beetle icon */
 
 div.mound-grid>img[src$="beetleunsorted.png"] {
-content:url('https://i.postimg.cc/nhWW966p/images-steamusercontent-we.jpg') !important;
+content:url('https://imgur.com/4d90MRo.gif') !important;
 background-size: cover;
 width: 130px;
 height: 92x;
@@ -597,7 +597,7 @@ border: none !important;
 border-radius: 8px !important;} 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
-content:url('https://i.postimg.cc/nhWW966p/images-steamusercontent-we.jpg') !important;
+content:url('https://imgur.com/4d90MRo.gif') !important;
 background-size: cover;
 width: 130px;
 height: 92x;
