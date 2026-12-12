@@ -786,6 +786,16 @@ img[src$="gold.png"] {
 img[src$="silver.png"] {
     content:url('https://static.lioden.com/images/shards.png')!important;
     width:20px!important; }
+
+
+/* event images */
+/*Snuhlions*/
+div.feature.auto.center img {
+content: url("https://imgur.com/4d90MRo.gif") !important;}
+
+
+
+
 	
 /* CREDIT - no touchy this part, the code will work just fine */
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
