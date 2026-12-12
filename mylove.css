@@ -54,13 +54,13 @@ BUT I recommend repeating patterns rather than full images. */
 body {
 background: url('https://i.postimg.cc/BnGn0KwB/images-steamusercontent.jpg') center center fixed;
 background-size: 100%;
-color: #HEX; } }
+color: #FFFFFF; } }
 
 @media screen and (max-width: 600px){
 body {
 background: url('https://i.postimg.cc/BnGn0KwB/images-steamusercontent.jpg') center center fixed;
 background-size: cover;
-color: #HEX; } }
+color: #FFFFFF; } }
 
 /* SCROLL BOXES */
  
