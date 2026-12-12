@@ -438,6 +438,12 @@ border: none !important;
 border-collapse: separate;
 border-radius: 0px; }
 
+/* BOLD TITLE */
+}
+.xlarge.b {
+font-weight: bold;
+}
+
 /*
 .table {
 background: url("https://imgur.com/4d90MRo.gif");
@@ -630,7 +636,7 @@ font-weight: bold;
 font-size: 14px; }
 
 img[src*="cave/default"] {
-content: url('IMG LINK') !important;}
+content: url('https://static.lioden.com/images/dynamic/backgrounds/draconids.png') !important;}
 
 table#pride.table, table#pride.table a, table#pride.table a:visited {
 color: #000000 !important; }
