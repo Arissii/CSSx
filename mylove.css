@@ -625,7 +625,7 @@ table#pride.table .xsmall just puts the lion subtext back to its regular size, s
 .xsmalls earlier when fixing FAPA. you can remove this if you want the bigger text. */
 
 .featured-lion {
-background: rgba(18, 18, 20, 0.7) !important;
+background: rgba(18, 18, 20, 0.0) !important;
 color: #000000 !important;
 border: none !important;
 border-radius: 8px !important;
@@ -635,8 +635,12 @@ max-width: 640px;
 font-weight: bold;
 font-size: 14px; }
 
-img[src*="cave/default"] {
+.featured-lion img[src$='//static.lioden.com/images/cave/default.png'] {
 content: url('https://static.lioden.com/images/dynamic/backgrounds/draconids.png') !important;}
+
+.featured-lion .b {
+    padding-top: 8px;
+}
 
 table#pride.table, table#pride.table a, table#pride.table a:visited {
 color: #000000 !important; }
