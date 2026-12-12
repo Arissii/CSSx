@@ -635,13 +635,8 @@ max-width: 640px;
 font-weight: bold;
 font-size: 14px; }
 
-.featured-lion img[src$='//static.lioden.com/images/cave/default.png'] {
-content: url('https://static.lioden.com/images/dynamic/backgrounds/draconids.png') !important;}
-
-.featured-lion .b {
-    padding-top: 8px;
-}
-
+img[src*="cave/default"] {
+content: url('https://imgur.com/fK7dq2B.png') !important;}
 table#pride.table, table#pride.table a, table#pride.table a:visited {
 color: #000000 !important; }
 
