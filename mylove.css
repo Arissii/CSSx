@@ -416,7 +416,7 @@ view breeding requests, view user log, and view attack history buttons */
 .feature {
 background: rgba(220, 222, 221, 0.9) !important;
 color: #121214 !important;
-border: 3px dashed #000000 !important;
+border: 3px dashed #FEFFFF !important;
 border-radius: 8px !important;  }
 
 div.left {
