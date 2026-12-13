@@ -726,7 +726,14 @@ Codes may be edited, used in commissions or for personal use
 Please do not remove credit
 */
 
-/* king dynasty */
+/* messing with dynastylist here, delete if something goes wrong 735 */
+.dynastylist {
+	width: 142px;
+{
+
+
+
+/* king dynasty *
 img[src$="den_ancestors.png"] {
 	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
 	width: 240px;
@@ -736,7 +743,7 @@ border-radius: 8px !important;
 
 }
 
-/* pride dynasty */
+/* pride dynasty *
 img[src$="ancestorsfem.png"] {
 	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
 	width: 240px;
@@ -745,7 +752,7 @@ border: none !important;
 border-radius: 8px !important;
 }
 
-/* achievements */
+/* achievements *
 img[src$="den_achievements.png"] {
 	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
 	width: 240px;
@@ -755,7 +762,7 @@ border-radius: 8px !important;
 
 }
 
-/* showcase */
+/* showcase *
 img[src$="den_showcase.png"] {
 	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
 	width: 240px;
@@ -764,7 +771,7 @@ border: none !important;
 border-radius: 8px !important;
 }
 
-/* beetle book */
+/* beetle book *
 img[src$="den_beetlebook.png"] {
 content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
 width: 240px;
