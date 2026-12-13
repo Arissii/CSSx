@@ -651,6 +651,15 @@ border-bottom: none !important; }
 td.bottom a, th a {
 border-bottom: none !important; }
 
+/* Make containers hover
+.dynastylist:hover,
+.feature:hover,
+.cave-grid:hover,
+.mound-grid:hover {
+  background: linear-gradient(180deg, rgba(25, 25, 25, 0.6) 0%, rgba(25, 25, 25, 0.6) 100%) !important;
+  border-color: #ffffff !important;
+*/
+
 /* BOXES
 do not give the box container a background.
 Box1, Box2, & Box3 can be repeated as many times as possible, just make sure you properly close them.
