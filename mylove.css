@@ -100,11 +100,11 @@ Plan accordingly. */
  
 a:link,
 a:visited {
-color: #121214 !important;
+color: #FFFFFF !important;
 background: none !important; }
    
 a:hover {
-color: #000000 !important; }
+color: #FEFFFF !important; }
  
 /* MAIN PANEL - The panel in front of your background image. Usually a solid color on Lioden.
 You can make it a solid color by either using a HEX code, or by setting the final number in RGBA to 1.0 */
@@ -118,7 +118,7 @@ border-radius: 8px; }
 background: none; } 
 */
 .container.main {
-background: radial-gradient(circle,rgba(69, 95, 92, 0.37) 0%, rgba(18, 18, 20, 0.58) 100%);
+background: radial-gradient(circle,rgba(242, 242, 242, 0.68) 0%, rgba(91, 126, 122, 0.59) 100%);
 border: #000000;
 box-shadow: none;
 border-radius: 8px; }
@@ -289,7 +289,7 @@ are contained, where your event currency is displayed, etc. */
 
 .panel {
 background-image: url("https://imgur.com/fK7dq2B.png") !important;
-color: #121214 !important;
+color: #FEFFFF !important;
 border: none !important;
 border-radius: 8px !important;
 box-shadow: none !important;  }
@@ -433,8 +433,9 @@ Table - the background behind your table. You can make this a solid color by rep
 rgba(0, 0, 0, 0.0) with a HEX code, or by replacing the 0.0 with a 1.0 */
  
 .table {
-background: rgba(0, 0, 0, 0.0);
-border: none !important;
+background: rgba(174, 194, 182, 0.55);
+border: solid !important;
+border-color: #000000 ;
 border-collapse: separate;
 border-radius: 0px; }
 
@@ -494,9 +495,7 @@ table#player img {
 opacity: 1.0;
 border-radius: 50%; }
 
-/* LIODEN LOGO REPLACER - You can use any image, but the 192x120 size works best.
-otherwise it can make your navbar look weird.
-192x120 */
+/* LIODEN LOGO REPLACER - 192x120 */
    
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 display: none;}
@@ -504,7 +503,6 @@ div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
 content: url('https://cdn-icons-png.flaticon.com/128/2862/2862478.png'); }
  
 /* TEXT BOXES & BUTTONS -
-all text boxes and buttons will be whatever color you put in here
 you can separate them, just by copy and pasting names and the css code behind it
 for example, for input to be red while everything else is white, it would look like this
 input {background: red !important;}
@@ -626,7 +624,7 @@ table#pride.table .xsmall just puts the lion subtext back to its regular size, s
 
 .featured-lion {
 background: rgba(18, 18, 20, 0.0) !important;
-color: #000000 !important;
+color: #FEFFFF !important;
 border: none !important;
 border-radius: 8px !important;
 padding: 0;
