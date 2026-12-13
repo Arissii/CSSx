@@ -541,7 +541,7 @@ you can copy and paste for more caves or mounds than what's provided
 /* This makes ALL cave images, including nesting, unsorted, etc., be the same thing */
 
 div.cave-grid>img {
-content: url('https://imgur.com/4d90MRo.gif')!important;
+content: url('https://i.postimg.cc/LXJ63Ksh/images-steamusercontent-q.jpg')!important;
 width: 260px;
 height: 90px;
 border: none !important;
@@ -550,7 +550,7 @@ border-radius: 8px !important;}
 /* If you want all your caves to have the same image, use this */
 
 div.cave-grid>img[src$="cavedefault.jpg"] {
-content: url('https://imgur.com/4d90MRo.gif')!important;
+content: url('https://i.postimg.cc/LXJ63Ksh/images-steamusercontent-q.jpg')!important;
 width: 260px;
 height: 90px;
 border: none !important;
