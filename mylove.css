@@ -737,7 +737,7 @@ Please do not remove credit
 img[src$="den_ancestors.png"] {
 	content:url('https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExOXQ5cWx6Nmo2YmY5bmJmZmx4dWFzcTNzYmZ1MDlxNnQ3djI5dmI1bCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nEuTuI4yvFXA1qSUaD/giphy.gif')!important;
 	width: 240px;
-height: 90px;
+height: auto;
 border: none !important;
 border-radius: 8px !important;
 
