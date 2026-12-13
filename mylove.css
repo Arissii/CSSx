@@ -438,7 +438,7 @@ background: rgba(174, 194, 182, 0.55);
 border: solid !important;
 border-color: #000000 ;
 border-collapse: separate;
-border-radius: 0px; }
+border-radius: 8px; }
 
 /* BOLD TITLE */
 }
@@ -656,7 +656,7 @@ border-bottom: none !important; }
 .feature:hover,
 .cave-grid:hover,
 .mound-grid:hover {
-  background: linear-gradient(180deg, rgba(25, 25, 25, 0.6) 0%, rgba(25, 25, 25, 0.6) 100%) !important;
+  background: linear-gradient(180deg, rgba(25, 25, 25, 0.1) 0%, rgba(25, 25, 25, 0.1) 100%) !important;
   border-color: #ffffff !important;
 */
 
