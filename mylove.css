@@ -728,14 +728,14 @@ Please do not remove credit
 
 /* messing with dynastylist here, delete if something goes wrong 735 */
 .dynastylist {
-	width: 167.5px;
+	width: 170px;
 {
 
 
 
-/* king dynasty *
+/* king dynasty */
 img[src$="den_ancestors.png"] {
-	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
+	content:url('https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExOXQ5cWx6Nmo2YmY5bmJmZmx4dWFzcTNzYmZ1MDlxNnQ3djI5dmI1bCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nEuTuI4yvFXA1qSUaD/giphy.gif')!important;
 	width: 240px;
 height: 90px;
 border: none !important;
@@ -743,18 +743,18 @@ border-radius: 8px !important;
 
 }
 
-/* pride dynasty *
+/* pride dynasty */
 img[src$="ancestorsfem.png"] {
-	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
+	content:url('https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExOXQ5cWx6Nmo2YmY5bmJmZmx4dWFzcTNzYmZ1MDlxNnQ3djI5dmI1bCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nEuTuI4yvFXA1qSUaD/giphy.gif')!important;
 	width: 240px;
 height: 90px;
 border: none !important;
 border-radius: 8px !important;
 }
 
-/* achievements *
+/* achievements */
 img[src$="den_achievements.png"] {
-	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
+	content:url('https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExOXQ5cWx6Nmo2YmY5bmJmZmx4dWFzcTNzYmZ1MDlxNnQ3djI5dmI1bCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nEuTuI4yvFXA1qSUaD/giphy.gif')!important;
 	width: 240px;
 height: 90px;
 border: none !important;
@@ -762,18 +762,18 @@ border-radius: 8px !important;
 
 }
 
-/* showcase *
+/* showcase */
 img[src$="den_showcase.png"] {
-	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
+	content:url('https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExOXQ5cWx6Nmo2YmY5bmJmZmx4dWFzcTNzYmZ1MDlxNnQ3djI5dmI1bCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nEuTuI4yvFXA1qSUaD/giphy.gif')!important;
 	width: 240px;
 height: 90px;
 border: none !important;
 border-radius: 8px !important;
 }
 
-/* beetle book *
+/* beetle book */
 img[src$="den_beetlebook.png"] {
-content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
+content:url('https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExOXQ5cWx6Nmo2YmY5bmJmZmx4dWFzcTNzYmZ1MDlxNnQ3djI5dmI1bCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nEuTuI4yvFXA1qSUaD/giphy.gif')!important;
 width: 240px;
 height: 90px;
 border: none !important;
