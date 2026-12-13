@@ -207,8 +207,9 @@ color: #HEX !important;}
 
 /* CURSOR
 */
-    *{cursor: url(https://cdn.cursors-4u.net/css-previews/resident-evil-umbrella-21f709c5-css.webp) 0 0, auto !important;}
-
+    {
+  cursor: url('https://cdn.cursors-4u.net/css-previews/resident-evil-umbrella-21f709c5-css.webp') 0 0, auto !important;
+}
 
 
 /* PAGEDOLL */ /*
@@ -520,7 +521,7 @@ text-shadow: none !important; }
  
 .cave-grid,
 .mound-grid {
-background: rgba(18, 18, 20, 0.7) !important;
+background: rgba(18, 18, 20, 0.5) !important;
 color: #FEFFFF !important;
 border: none !important;
 border-radius: 8px !important; }
