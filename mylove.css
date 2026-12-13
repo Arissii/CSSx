@@ -728,60 +728,61 @@ Please do not remove credit
 
 /* messing with dynastylist here, delete if something goes wrong 735 */
 .dynastylist {
-	width: 171px;
-{
+width: 170.5px;
 
 
 
-/* king dynasty */
-img[src$="den_ancestors.png"] {
-	content:url('https://imgur.com/fFP1uUO.gif')!important;
+
+	/* king dynasty */
+	img[src$="den_ancestors.png"] {
+		content: url('https://imgur.com/fFP1uUO.gif')!important;
+		width: 240px;
+	height: auto;
+	border: none !important;
+	border-radius: 8px !important;
+	
+	}
+	
+	/* pride dynasty */
+	img[src$="ancestorsfem.png"] {
+		content: url('https://imgur.com/fFP1uUO.gif')!important;
+		width: 240px;
+	height: 90px;
+	border: none !important;
+	border-radius: 8px !important;
+	}
+	
+	/* achievements */
+	img[src$="den_achievements.png"] {
+		content: url('https://imgur.com/fFP1uUO.gif')!important;
+		width: 240px;
+	height: 90px;
+	border: none !important;
+	border-radius: 8px !important;
+	
+	}
+	
+	/* showcase */
+	img[src$="den_showcase.png"] {
+		content: url('https://imgur.com/fFP1uUO.gif')!important;
+		width: 240px;
+	height: 90px;
+	border: none !important;
+	border-radius: 8px !important;
+	}
+	
+	/* beetle book */
+	img[src$="den_beetlebook.png"] {
+	content: url('https://imgur.com/fFP1uUO.gif')!important;
 	width: 240px;
-height: auto;
-border: none !important;
-border-radius: 8px !important;
+	height: 90px;
+	border: none !important;
+	border-radius: 8px !important;
+	}
 
 }
 
-/* pride dynasty */
-img[src$="ancestorsfem.png"] {
-	content:url('https://imgur.com/fFP1uUO.gif')!important;
-	width: 240px;
-height: 90px;
-border: none !important;
-border-radius: 8px !important;
-}
-
-/* achievements */
-img[src$="den_achievements.png"] {
-	content:url('https://imgur.com/fFP1uUO.gif')!important;
-	width: 240px;
-height: 90px;
-border: none !important;
-border-radius: 8px !important;
-
-}
-
-/* showcase */
-img[src$="den_showcase.png"] {
-	content:url('https://imgur.com/fFP1uUO.gif')!important;
-	width: 240px;
-height: 90px;
-border: none !important;
-border-radius: 8px !important;
-}
-
-/* beetle book */
-img[src$="den_beetlebook.png"] {
-content:url('https://imgur.com/fFP1uUO.gif')!important;
-width: 240px;
-height: 90px;
-border: none !important;
-border-radius: 8px !important;
-}
-
-
-
+	
 /* GOLD BEETLE */
 img[src$="gold.png"] {
     content:url('https://static.lioden.com/images/layout/HeartShell.png')!important;
@@ -791,13 +792,12 @@ img[src$="gold.png"] {
 img[src$="silver.png"] {
     content:url('https://static.lioden.com/images/shards.png')!important;
     width:20px!important; }
-
-
+	
+	
 /* event images */
 /*Snuhlions*/
 div.feature.auto.center img {
 content: url("https://imgur.com/4d90MRo.gif") !important;}
-
 
 
 
