@@ -483,7 +483,7 @@ you can copy and paste for more caves or mounds than what's provided
 div.cave-grid>img {
 content: url('https://imgur.com/AmRnyK7.png')!important;
 width: 260px;
-height: auto;
+height: 120px;
 border: none !important;
 border-radius: 4px !important;}
 
@@ -492,7 +492,7 @@ border-radius: 4px !important;}
 div.cave-grid>img[src$="cavedefault.jpg"] {
 content: url('https://imgur.com/AmRnyK7.png')!important;
 width: 260px;
-height: auto;
+height: 120px;
 border: none !important;
 border-radius: 4px !important;}
 
