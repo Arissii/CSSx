@@ -106,7 +106,7 @@ color: #D78930 !important; }
 
 .container.main {
 background: /*#9E631F8*/ rgba(158, 99, 31, 0.8)  ;
-border: solid #FFF7EB;
+border: none ;
 box-shadow: none;
 border-radius: 4px; }
 .col-md-9 {
