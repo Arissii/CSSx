@@ -97,10 +97,12 @@ font-size: 18px;}
 a:link,
 a:visited {
 color: #FFC473 !important;
+	text-shadow: 1px 1px 3px #FEFFFF;
 background: none !important; }
    
 a:hover {
-color: #D78930 !important; }
+color: #D78930 !important;
+	text-shadow: 2px 2px 4px #FEFFFF;}
  
 /* MAIN PANEL - The panel in front of your background image. */
 
@@ -589,14 +591,14 @@ border-bottom: none !important; }
 td.bottom a, th a {
 border-bottom: none !important; }
 
-/* Make containers hover
+/* Make containers hover */
 .dynastylist:hover,
 .feature:hover,
 .cave-grid:hover,
 .mound-grid:hover {
-  background: linear-gradient(180deg, rgba(25, 25, 25, 0.1) 0%, rgba(25, 25, 25, 0.1) 100%) !important;
+  background: linear-gradient(180deg,rgba(62, 42, 20, 0.1) 0%, rgba(136, 85, 27, 0.1) 100%) !important;
   border-color: #FFEED6 !important;
-*/
+
 
 /* BOXES
 do not give the box container a background.
