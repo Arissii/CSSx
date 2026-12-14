@@ -483,7 +483,7 @@ you can copy and paste for more caves or mounds than what's provided
 div.cave-grid>img {
 content: url('https://imgur.com/AmRnyK7.png')!important;
 width: 260px;
-height: 90px;
+height: auto;
 border: none !important;
 border-radius: 4px !important;}
 
@@ -492,7 +492,7 @@ border-radius: 4px !important;}
 div.cave-grid>img[src$="cavedefault.jpg"] {
 content: url('https://imgur.com/AmRnyK7.png')!important;
 width: 260px;
-height: 90px;
+height: auto;
 border: none !important;
 border-radius: 4px !important;}
 
@@ -693,7 +693,7 @@ margin: auto;
 	img[src$="ancestorsfem.png"] {
 		content: url('https://imgur.com/5F9yaAB.png')!important;
 		width: 240px;
-	height: 90px;
+	height: auto;
 	border: none !important;
 	border-radius: 4px !important;
 	}
@@ -702,7 +702,7 @@ margin: auto;
 	img[src$="den_achievements.png"] {
 		content: url('https://imgur.com/5F9yaAB.png')!important;
 		width: 240px;
-	height: 90px;
+	height: auto;
 	border: none !important;
 	border-radius: 4px !important;
 	
@@ -712,7 +712,7 @@ margin: auto;
 	img[src$="den_showcase.png"] {
 		content: url('https://imgur.com/5F9yaAB.png')!important;
 		width: 240px;
-	height: 90px;
+	height: auto;
 	border: none !important;
 	border-radius: 4px !important;
 	}
@@ -721,7 +721,7 @@ margin: auto;
 	img[src$="den_beetlebook.png"] {
 	content: url('https://imgur.com/5F9yaAB.png')!important;
 	width: 240px;
-	height: 90px;
+	height: auto;
 	border: none !important;
 	border-radius: 4px !important;
 	}
