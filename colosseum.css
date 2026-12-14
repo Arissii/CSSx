@@ -97,12 +97,12 @@ font-size: 18px;}
 a:link,
 a:visited {
 color: #FFC473 !important;
-	text-shadow: 1px 1px 3px #FEFFFF;
+	text-shadow: 1px 1px 3px rgba(254, 255, 255, 0.3);
 background: none !important; }
    
 a:hover {
 color: #D78930 !important;
-	text-shadow: 2px 2px 4px #FEFFFF;}
+	text-shadow: 2px 2px 4px rgba(254, 255, 255, 0.7);}
  
 /* MAIN PANEL - The panel in front of your background image. */
 
