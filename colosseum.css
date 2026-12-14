@@ -118,7 +118,7 @@ background: none; }
 .navbar - "Den", "Crossroads", etc. */
  
 .topbar {
-background: linear-gradient(180deg,rgba(74, 49, 12, 1) 0%, rgba(232, 190, 132, 1) 100%) !important;
+background: linear-gradient(180deg,rgba(74, 49, 12, 1) 0%, rgba(158, 99, 31, 0.8) 100%) !important;
   background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre-v2.png");
 color: #FFEED6 !important;
 border: none !important;
@@ -129,14 +129,14 @@ background: #9E631F !important;
 color: #FFEED6 !important; }
  
 .navbar {
-background: linear-gradient(180deg,rgba(74, 49, 12, 1) 0%, rgba(232, 190, 132, 1) 100%) !important;
+background: linear-gradient(180deg,rgba(74, 49, 12, 1) 0%, rgba(158, 99, 31, 0.8) 100%) !important;
   background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre-v2.png");
 color: #FFEED6 !important;
 border: none !important;
 border-radius: 4px !important; }
 
 .navbar li a:hover {
-background: linear-gradient(180deg,rgba(62, 42, 20, 1) 0%, rgba(226, 174, 101, 1) 100%); !important;
+background: linear-gradient(180deg,rgba(62, 42, 20, 1) 0%, rgba(136, 85, 27, 0.8) 100%); !important;
   background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre-v2.png");
 color: #FFEED6 !important; 
 text-shadow: 2px 2px 4px #FEFFFF;
@@ -403,9 +403,9 @@ th is every other header on your den, like sparring table, reclaim left lions,
 edit details, etc. */
 
 .top, .bottom, th {
-background: #D78930 !important;
+background: #663C00 !important;
 color: #FFEED6 !important;
-border: solid #663C00 !important;
+border: solid #FFEED6 !important;
 border-radius: 4px !important; }
 
 /* table.left - edit your details panel once open
@@ -444,7 +444,7 @@ border-radius: 50%; }
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 display: none;}
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
-content: url('https://imgur.com/iqkigKO.png');
+content: url('https://imgur.com/1ApaRsZ.png');
 height: 120px;
 	width: auto; }
  
@@ -481,7 +481,7 @@ you can copy and paste for more caves or mounds than what's provided
 /* This makes ALL cave images, including nesting, unsorted, etc., be the same thing */
 
 div.cave-grid>img {
-content: url('https://imgur.com/AmRnyK7')!important;
+content: url('https://imgur.com/AmRnyK7.png')!important;
 width: 260px;
 height: 90px;
 border: none !important;
@@ -490,7 +490,7 @@ border-radius: 4px !important;}
 /* If you want all your caves to have the same image, use this */
 
 div.cave-grid>img[src$="cavedefault.jpg"] {
-content: url('https://imgur.com/AmRnyK7')!important;
+content: url('https://imgur.com/AmRnyK7.png')!important;
 width: 260px;
 height: 90px;
 border: none !important;
@@ -529,7 +529,7 @@ height: 75px; }
 /* This changes unsorted beetle icon */
 
 div.mound-grid>img[src$="beetleunsorted.png"] {
-content:url('https://imgur.com/SIeto1w') !important;
+content:url('https://imgur.com/SIeto1w.png') !important;
 background-size: cover;
 width: 130px;
 height: 92x;
@@ -537,7 +537,7 @@ border: none !important;
 border-radius: 4px !important;} 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
-content:url('https://imgur.com/SIeto1w') !important;
+content:url('https://imgur.com/SIeto1w.png') !important;
 background-size: cover;
 width: 130px;
 height: 92x;
