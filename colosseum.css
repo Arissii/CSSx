@@ -256,7 +256,7 @@ Bars will also inherit the border-radius value from this one. */
 background: #FFEED6 !important; 
 background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre-v2.png");
 border-radius: 6px !important;
-color: #FFEED6 !important;}
+color: #9E631F !important;}
 
 
 /* ENERGY */ .progress-bar-warning { 
@@ -573,7 +573,7 @@ font-weight: bold;
 font-size: 14px; }
 
 img[src*="cave/default"] {
-content: url('https://imgur.com/qmXyUjw.png') !important;}
+content: url('https://imgur.com/dkB3Gz1.png') !important;}
 table#pride.table, table#pride.table a, table#pride.table a:visited {
 color: #FEFFFF !important; }
 
@@ -617,7 +617,7 @@ height: 250px; }
    
 .Box1 {
 float: left;
-background-image: url('https://imgur.com/qmXyUjw.png') !important;
+background-image: url('https://imgur.com/dkB3Gz1.png') !important;
 color: #FFF7EB !important;
 border: none !important;
 border-radius: 4px !important;
@@ -634,7 +634,7 @@ height: 250px; }
    
 .Box2 {
 float: right;
-background-image: url('https://imgur.com/qmXyUjw.png') !important;
+background-image: url('https://imgur.com/dkB3Gz1.png') !important;
 color: #FFF7EB !important;
 border: none !important;
 border-radius: 4px !important;
@@ -651,7 +651,7 @@ height: 250px; }
 	
 .Box3 {
 float: right;
-background-image: url('https://imgur.com/qmXyUjw.png') !important;
+background-image: url('https://imgur.com/dkB3Gz1.png') !important;
 color: #FFF7EB !important;
 border: ridge !important;
 border-radius: 4px !important;
@@ -732,7 +732,7 @@ margin: auto;
 /* event images */
 /*Snuhlions*/
 div.feature.auto.center img {
-content: url("https://imgur.com/qmXyUjw.png") !important;}
+content: url("https://imgur.com/dkB3Gz1.png") !important;}
 
 	
 /* CREDIT - no touchy this part, the code will work just fine */
