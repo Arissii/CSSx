@@ -691,7 +691,7 @@ margin: auto;
 	img[src$="den_ancestors.png"] {
 		content: url('link')!important;
 		width: 240px;
-	height: auto;
+	height: 90;
 	border: none !important;
 	border-radius: 8px !important;
 	
@@ -747,7 +747,7 @@ content: url("link") !important;}
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
  
 .breadcrumb::after {
-content: "by Arissi(522711)";
+content: "by Arissi (#522711)";
 color: #000000;
 position: absolute;
 right: 15%;
