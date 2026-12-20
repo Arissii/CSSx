@@ -807,7 +807,9 @@ content: url("https://imgur.com/4d90MRo.gif") !important;}
 
 /* CURSOR
 */
-	*{cursor: url(https://cdn.cursors-4u.net/css-previews/resident-evil-umbrella-21f709c5-css.webp) 0 0, auto !important;}
+	* {
+  cursor: url('https://cdn.cursors-4u.net/previews/christmas-aurora-cursor-ffb5651f6607-06837a41-preview-128.webp') 8 8, auto !important;
+}
 	
 /* CREDIT - no touchy this part, the code will work just fine */
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
