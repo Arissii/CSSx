@@ -802,7 +802,97 @@ img[src$="gold.png"] {
 img[src$="silver.png"] {
     content:url('https://static.lioden.com/images/shards.png')!important;
     width:20px!important; }
-	
+
+/*JAN - Great Hunger
+img[src$="dermestid.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/8/8e/Dung_Defender_Stagger.png')!important;
+    width: 20px!important; 
+    height: 20px !important;}
+/*FEB - Aphrodisia
+img[src$="heartshell.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/e/e8/Icon_HK_Crystal_Heart.png')!important;
+    width: 20px!important;
+    height: 20px !important;}
+/*MARCH - Anti-Poaching
+img[src$="beetlerhino.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/1/15/Unbreakable_Heart.png')!important;
+    width: 20px!important; 
+    height: 20px !important;}
+/*APRIL - Rabbit Hunting
+img[src$="easteregg.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/3/3f/Rancid_Egg.png')!important;
+    width: 20px!important;
+    height: 20px !important;}
+/*MAY - Championships
+img[src$="beetlemant.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/f/f6/Heavy_Blow.png')!important;
+    width: 20px!important;
+    height: 20px !important;}
+/*JUNE - Rise of the Serpent
+img[src$="khepri.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/7/70/Dashmaster.png')!important;
+    width: 20px!important;
+    height: 20px !important;}
+/*JULY - METEORITE SHARDS - Meteor Showers
+img[src$="shard.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/6/6c/HK_Mask_Lifeblood.png')!important;
+    width: 20px!important;
+    height: 20px !important;}
+/*JULY - AXION CORES - Meteor Showers
+img[src$="axion.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/9/94/Dream_Wielder.png')!important;
+    width: 20px!important;
+    height: 20px !important;}
+/*AUG - CARRION BONES - Droughts & Fires
+img[src$="beetlecarrion.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/f/f2/Stalwart_Shell.png')!important;
+    width: 20px!important;
+    height: 20px !important;}
+/*AUG - DRY BONES - Droughts & Fires
+img[src$="bone.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/9/98/5Geo.png')!important;
+    width: 20px!important;
+    height: 20px !important;}
+/*SEPT - JEWEL BEETLES - Locust Plague
+img[src$="beetlejewel.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/e/eb/Hiveblood.png')!important;
+    width: 20px!important; 
+    height: 20px !important;}
+/*SEPT - ELDRITCH TOKENS - Locust Plague
+img[src$="eldritch.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/b/bb/Void_Heart.png')!important;
+    width: 20px!important; 
+    height: 20px !important;}
+/*OCT - BLOOD BEETLES - To Hell With Rabies
+img[src$="beetleblood.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/1/18/Grimmchild03.png')!important;
+    width: 20px!important; 
+    height: 20px !important;}
+/*OCT - NEPHILIM FEATHERS - Angels
+img[src$="nephelinefeather.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/7/7e/Delicate_Flower.png')!important;
+    width: 20px!important; 
+    height: 20px !important;}
+/*OCT - DEMON SCALES - Demons
+img[src$="demonicscale.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/1/13/Sharp_Shadow.png')!important;
+    width: 20px!important; 
+    height: 20px !important;}
+/*NOV - Whispering Ancestors
+img[src$="scarabbeetle.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/6/67/Joni%27s_Blessing.png')!important;
+    width: 20px!important; 
+    height: 20px !important;}
+/*DEC - Season of Gifting
+img[src$="stinkbug.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/c/c6/Glowing_Womb.png')!important;
+    width: 20px!important; 
+    height: 20px !important;}
+/*TREASURE HUNT - Doubloons
+img[src$="icon_doubloon.png"] {
+    content:url('https://cdn.wikimg.net/en/hkwiki/images/e/eb/Pale_Ore.png')!important;
+    width: 20px!important; 
+    height: 20px !important;} 
 	
 /* event images */
 /*Snuhlions*/
