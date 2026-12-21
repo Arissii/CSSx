@@ -53,7 +53,7 @@ BUT I recommend repeating patterns rather than full images. */
 @media screen and (min-width: 601px) { 
 body {
 /* background: url('https://i.postimg.cc/BnGn0KwB/images-steamusercontent.jpg') center center fixed; */
-background: url('https://imgur.com/0ZVMqKu.gif'), url('https://i.postimg.cc/BnGn0KwB/images-steamusercontent.jpg') ;
+background: url('https://imgur.com/hlbgTDj.gif') top-left , url('https://i.postimg.cc/BnGn0KwB/images-steamusercontent.jpg') ;
 background-size: 100%;
 color: #FFFFFF; } }
 
