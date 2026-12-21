@@ -726,22 +726,6 @@ height: 250px; }
 
 /* Html? */
 /* Code from https://stackoverflow.com/questions/24154666/background-size-cover-not-working-on-ios/43058483#43058483 */
-html:not(.nolayout) body:after {
-	content:"";
-	position:fixed; /* stretch a fixed position to the whole screen */
-	top: 0;
-	height: 200vh; /* fix for mobile browser address bar appearing disappearing */
-	left: 0;
-	right: 0;
-	z-index:-1; /* needed to keep in the background */
-	background: url('https://i.postimg.cc/fybgJ524/se-tsuchiya-d-Mz-MMdmq1-RM-unsplash22.jpg') center center;
-	-webkit-background-size: cover;
-	-moz-background-size: cover;
-	-o-background-size: cover;
-	background-size: cover;
-	color: #ffffff !important;
-
-}
 
 
 /* King Dynasty and stuff */
