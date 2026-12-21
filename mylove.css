@@ -52,7 +52,8 @@ BUT I recommend repeating patterns rather than full images. */
  
 @media screen and (min-width: 601px) { 
 body {
-background: url('https://i.postimg.cc/BnGn0KwB/images-steamusercontent.jpg') center center fixed;
+/* background: url('https://i.postimg.cc/BnGn0KwB/images-steamusercontent.jpg') center center fixed; */
+background: url('https://imgur.com/0ZVMqKu.gif') repeat, url('https://i.postimg.cc/BnGn0KwB/images-steamusercontent.jpg') no-repeat;
 background-size: 100%;
 color: #FFFFFF; } }
 
