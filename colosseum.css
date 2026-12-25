@@ -513,15 +513,14 @@ height: auto !important; }
 delete the width and height sections if you're using images that are 120 x 60*/
 
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
-content: url('https://imgur.com/5F9yaAB.png')!important;
-width: 75px;
-height: 75px; }
+content: url('https://imgur.com/5F9yaAB.png')!important; }
+
 div.cave-grid>img[src$="nestingbanner.png"] {
 	content: url('https://imgur.com/WYVDC85.png')!important; }
+
 div.cave-grid>img[src$="prideoverviewbanner.png"] {
-content: url('https://imgur.com/qmXyUjw.png')!important;
-width: 75px;
-height: 75px; }
+content: url('https://imgur.com/qmXyUjw.png')!important; }
+
 
 /* This changes unsorted beetle icon */
 
@@ -609,6 +608,32 @@ border-bottom: none !important; }
     width: 25px!important;
     height: 25px;
 }
+
+
+/* DAY */
+img[src$="day.png"] {
+    content:url('https://imgur.com/CBKS2AW.png')!important;
+    width:20px!important;
+	margin-left:-40px;
+}
+/* NIGHT */
+img[src$="night.png"] {
+    content:url('https://imgur.com/kr9dpfn.png')!important;
+    width:20px!important;
+	margin-left:-40px;
+}
+
+/* DRY SEASON */
+img[src$="dry.png"] {
+    content:url('https://imgur.com/63Y6arg.png')!important;
+    width:30px!important;
+}
+/* WET SEASON */
+img[src$="wet.png"] {
+    content:url('https://imgur.com/dsXgeQ7.png')!important;
+    width:50px!important;
+}
+	
 
 /* BOXES
 do not give the box container a background.
