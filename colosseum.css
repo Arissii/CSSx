@@ -439,8 +439,8 @@ overflow: hidden; }
 #lion_image:after {
 content:url("https://imgur.com/faj4Kt4.png");
 position:absolute;
-	left: -3.2px;
-	top: 10.2px; }
+	left: -3.4px;
+	top: 9.8px; }
 table#player img {
 opacity: 1.0;
 border-radius: 10%; }
@@ -594,6 +594,21 @@ border-bottom: none !important; }
 .mound-grid:hover {
   background: linear-gradient(180deg,rgba(62, 42, 20, 0.1) 0%, rgba(136, 85, 27, 0.1) 100%) !important;
   border-color: #FFEED6 !important;
+
+/* MEMBER ONLINE */
+.member-online {
+    background: rgba(62, 42, 20, 0);
+    content:url('https://imgur.com/JzYpMMq.png')!important;
+    width:25px!important;
+    height:25px;
+}
+/* MEMBER OFFLINE */
+.member-offline {
+    background: rgba(62, 42, 20, 0);
+    content:url('https://imgur.com/swgPGoc.png')!important;
+    width:25px!important;
+    height:25px;
+}
 
 
 /* BOXES
