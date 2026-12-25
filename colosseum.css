@@ -434,16 +434,16 @@ background: none !important; }
    
 div#lion_image {
 opacity: 1.0;
-border-radius: 50%;
+border-radius: 10%;
 overflow: hidden; }   
 #lion_image:after {
 content:url("https://imgur.com/faj4Kt4.png");
 position:absolute;
-	left: -3px;
-	top: 10px; }
+	left: -3.2px;
+	top: 10.2px; }
 table#player img {
 opacity: 1.0;
-border-radius: 50%; }
+border-radius: 10%; }
 
 /* LIODEN LOGO REPLACER - 192x120 */
    
