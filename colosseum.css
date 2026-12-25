@@ -120,7 +120,7 @@ background: none; }
 .navbar - "Den", "Crossroads", etc. */
  
 .topbar {
-background: linear-gradient(180deg,rgba(74, 49, 12, 1) 0%, rgba(158, 99, 31, 0.8) 100%) !important;
+background: #4a310c !important;
   background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre-v2.png");
 color: #FFEED6 !important;
 border: none !important;
