@@ -436,6 +436,11 @@ div#lion_image {
 opacity: 1.0;
 border-radius: 50%;
 overflow: hidden; }   
+#lion_image:after {
+content:url("https://imgur.com/faj4Kt4.png");
+position:absolute;
+	left: -3px;
+	top: 10px; }
 table#player img {
 opacity: 1.0;
 border-radius: 50%; }
@@ -479,15 +484,6 @@ beetle mounds are 130x80px
 you can copy and paste for more caves or mounds than what's provided
 */
 
-/* This makes ALL cave images, including nesting, unsorted, etc., be the same thing */
-
-div.cave-grid>img {
-content: url('https://imgur.com/AmRnyK7.png')!important;
-width: 260px;
-height: 120px;
-border: none !important;
-border-radius: 4px !important;}
-
 /* If you want all your caves to have the same image, use this */
 
 div.cave-grid>img[src$="cavedefault.jpg"] {
@@ -515,15 +511,15 @@ height: auto !important; }
 
 /* This changes the image of each respective icon
 delete the width and height sections if you're using images that are 120 x 60*/
-/*
+
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
-content: url('IMG LINK')!important;
+content: url('https://imgur.com/5F9yaAB.png')!important;
 width: 75px;
 height: 75px; }
 div.cave-grid>img[src$="nestingbanner.png"] {
-	content: url('IMG LINK')!important; }
+	content: url('https://imgur.com/WYVDC85.png')!important; }
 div.cave-grid>img[src$="prideoverviewbanner.png"] {
-content: url('IMG LINK')!important;
+content: url('https://imgur.com/qmXyUjw.png')!important;
 width: 75px;
 height: 75px; }
 
