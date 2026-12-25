@@ -439,8 +439,8 @@ overflow: hidden; }
 #lion_image:after {
 content:url("https://imgur.com/faj4Kt4.png");
 position:absolute;
-	left: -3.9px;
-	top: 7px; }
+	left: -4.2px;
+	top: 5px; }
 table#player img {
 opacity: 1.0;
 border-radius: 10%; }
