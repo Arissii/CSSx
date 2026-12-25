@@ -594,46 +594,6 @@ border-bottom: none !important; }
   background: linear-gradient(180deg,rgba(62, 42, 20, 0.1) 0%, rgba(136, 85, 27, 0.1) 100%) !important;
   border-color: #FFEED6 !important;
 
-/* MEMBER ONLINE */
-.member-online {
-    background: rgba(207,207,207,0);
-    content:url('https://imgur.com/JzYpMMq.png')!important;
-    width: 25px!important;
-    height: 25px;
-}
-/* MEMBER OFFLINE */
-.member-offline {
-    background: rgba(207,207,207,0);
-    content:url('https://imgur.com/swgPGoc.png')!important;
-    width: 25px!important;
-    height: 25px;
-}
-
-
-/* DAY */
-img[src$="day.png"] {
-    content:url('https://imgur.com/CBKS2AW.png')!important;
-    width:20px!important;
-	margin-left:-40px;
-}
-/* NIGHT */
-img[src$="night.png"] {
-    content:url('https://imgur.com/kr9dpfn.png')!important;
-    width:20px!important;
-	margin-left:-40px;
-}
-
-/* DRY SEASON */
-img[src$="dry.png"] {
-    content:url('https://imgur.com/63Y6arg.png')!important;
-    width:30px!important;
-}
-/* WET SEASON */
-img[src$="wet.png"] {
-    content:url('https://imgur.com/dsXgeQ7.png')!important;
-    width:50px!important;
-}
-	
 
 /* BOXES
 do not give the box container a background.
@@ -762,6 +722,47 @@ margin: auto;
 	border-radius: 4px !important;
 	}
 
+
+/* MEMBER ONLINE */
+.member-online {
+    background: rgba(207,207,207,0);
+    content:url('https://imgur.com/JzYpMMq.png')!important;
+    width: 25px!important;
+    height: 25px;
+}
+/* MEMBER OFFLINE */
+.member-offline {
+    background: rgba(207,207,207,0);
+    content:url('https://imgur.com/swgPGoc.png')!important;
+    width: 25px!important;
+    height: 25px;
+}	
+
+	
+}
+
+/* DAY */
+img[src$="day.png"] {
+    content:url('https://imgur.com/CBKS2AW.png')!important;
+    width:20px!important;
+	margin-left:-40px;
+}
+/* NIGHT */
+img[src$="night.png"] {
+    content:url('https://imgur.com/kr9dpfn.png')!important;
+    width:20px!important;
+	margin-left:-40px;
+}
+
+/* DRY SEASON */
+img[src$="dry.png"] {
+    content:url('https://imgur.com/63Y6arg.png')!important;
+    width:20px!important;
+}
+/* WET SEASON */
+img[src$="wet.png"] {
+    content:url('https://imgur.com/dsXgeQ7.png')!important;
+    width:20px!important;
 }
 	
 	
