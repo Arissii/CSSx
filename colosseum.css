@@ -516,10 +516,14 @@ div.cave-grid>img[src$="unsortedlionsbanner.png"] {
 content: url('https://imgur.com/5F9yaAB.png')!important; }
 
 div.cave-grid>img[src$="nestingbanner.png"] {
-	content: url('https://imgur.com/WYVDC85.png')!important; }
+	content: url('https://imgur.com/WYVDC85.png')!important;
+height: 142px 
+width: 252.5px }
 
 div.cave-grid>img[src$="prideoverviewbanner.png"] {
-content: url('https://imgur.com/qmXyUjw.png')!important; }
+content: url('https://imgur.com/qmXyUjw.png')!important; 
+height: 142px 
+width: 252.5px }
 
 
 /* This changes unsorted beetle icon */
