@@ -434,13 +434,13 @@ background: none !important; }
    
 div#lion_image {
 opacity: 1.0;
-border-radius: 10%;
+border-radius: 50% 50% 10% 10%;
 overflow: hidden; }   
 #lion_image:after {
 content:url("https://imgur.com/faj4Kt4.png");
 position:absolute;
 	left: -4.2px;
-	top: 5px; }
+	top: 4px; }
 table#player img {
 opacity: 1.0;
 border-radius: 10%; }
