@@ -38,12 +38,12 @@ Solid Dotted Dashed Double Groove Ridge Inset Outset Hidden None  */
  
 /* FONTS - Import from Google Fonts */
  
-@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Odibee+Sans&family=Share+Tech&display=swap');
-body {font-family: "Odibee Sans", sans-serif;}
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Bpmf+Zihi+Kai+Std&family=Jersey+15&family=Patrick+Hand&family=Scope+One&display=swap');
+body {font-family: "Patrick Hand", cursive;}
  
-.topbar {font-family: "Odibee Sans", sans-serif;}
+.topbar {font-family: "Patrick Hand", cursive;}
  
-.navbar {font-family: "Odibee Sans", sans-serif;}
+.navbar {font-family: "Patrick Hand", cursive;}
 
 /* BACKGROUNDS 
 The first one is for PC, the second is for mobile. You can also use an image in the second one
@@ -74,7 +74,7 @@ background: #HEX;}
 background: #HEX; } 
 /* first number is thumb, second is track, firefox only */
 :root {
-scrollbar-color: #000000 #5B7E7A !important;
+scrollbar-color: #000000 #333229 !important;
 scrollbar-width: auto;}
  
 /* HEADERS -
@@ -119,7 +119,7 @@ border-radius: 8px; }
 background: none; } 
 */
 .container.main {
-background: rgba(91, 126, 122, 0.3) ;
+background: rgba(51, 50, 41, 0.3) ;
 border: #000000;
 box-shadow: none;
 border-radius: 8px;
@@ -135,26 +135,26 @@ and how many days a lioness has left until heat in caves
 .navbar li a:hover affects when you hover over a section of your navbar  */
  
 .topbar {
-background: #334745 !important;
+background: #2B3B3A !important;
 color: #121214 !important;
 /* text-shadow:0.2px 0.2px 5px #fff, 0.2px 0.2px 5px #ccc; */
 border: none !important;
 border-radius: 8px !important;  }
 
 .badge {
-background: #334745 !important;
+background: #2B3B3A !important;
 color: #121214 !important; }
  
 .navbar {
-background: #334745 !important;
+background: #2B3B3A !important;
 color: #121214 !important;
 border: none !important;
 border-radius: 8px !important; }
 
 .navbar li a:hover {
-background: #455F5C !important;
+background: #334745 !important;
 color: #000000 !important; 
-border: none !important;
+border: dotted #2B3B3A !important;
 border-radius: 8px !important; }
 
 /* This is mobile collapable navbar color changes.
@@ -329,7 +329,7 @@ color: #121214 !important; }
 
 /* This is the background of the progress bars, aka the empty part. */
 .progress {
-background:  #334745;
+background:  #2B3B3A;
 color: #121214 !important;
 border-radius: 6px !important;  }
  
@@ -456,7 +456,7 @@ th is every other header on your den, like sparring table, reclaim left lions,
 edit details, etc. */
 
 .top, .bottom, th {
-background: #5B7E7A !important;
+background: #333229 !important;
 color: #FEFFFF !important;
 border: none !important;
 border-radius: 8px !important; }
@@ -467,12 +467,12 @@ info about your den, like your territory, your king's stats, etc.
 .inner-table .right is used by the boxes next to the king's info, that displays the actual info. */
  
 .table .left {
-background: #5B7E7A;
+background: #333229;
 border-radius: 2px !important;
 color: #121214 !important; }
 
 .inner-table .left {
-background: #334745 !important;
+background: #2B3B3A !important;
 border-radius: 8px !important;  }
 
 .inner-table .right {
@@ -681,7 +681,7 @@ height: 250px; }
    
 .Box1 {
 float: left;
-background: #5B7E7A !important;
+background: #333229 !important;
 color: #000000 !important;
 border: none !important;
 border-radius: 8px !important;
@@ -715,7 +715,7 @@ height: 250px; }
 	
 .Box3 {
 float: right;
-background: #5B7E7A !important;
+background: #333229 !important;
 color: #000000 !important;
 border: ridge !important;
 border-radius: 8px !important;
