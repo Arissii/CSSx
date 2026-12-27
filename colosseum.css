@@ -195,13 +195,6 @@ background: #HEX !important;
 color: #FFEED6 !important;}
 
 
-/* CURSOR
-*/
-    {
-  cursor: url('https://cdn.cursors-4u.net/previews/da-vinci-s-pen-ac944e9f-32.webp') 0 0, auto !important;
-}
-
-
 /*COMMENT BOX 
 div#CommentBox is the color of the ENTIRE BOX, without comments in it. it is also the container
 .comment is the COMMENTS THEMSELVES
@@ -776,8 +769,10 @@ div.feature.auto.center img {
 content: url("https://imgur.com/dkB3Gz1.png") !important;}
 
 
-*{cursor: url('https://cdn.cursors-4u.net/previews/azure-gold-aura-gold-aura-working-in-background-cb106576-preview-32.webp') 6 2, auto !important;
-	
+/* CURSOR */
+*{cursor: url('https://cdn.cursors-4u.net/previews/da-vinci-s-pen-ac944e9f-32.webp') 0 0, auto !important;
+
+  
 /* CREDIT - no touchy this part, the code will work just fine */
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
  
