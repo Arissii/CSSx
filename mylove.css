@@ -119,10 +119,11 @@ border-radius: 8px; }
 background: none; } 
 */
 .container.main {
-background: radial-gradient(circle,rgba(242, 242, 242, 0.68) 0%, rgba(91, 126, 122, 0.59) 100%);
+background: rgba(91, 126, 122, 0.3) ;
 border: #000000;
 box-shadow: none;
-border-radius: 8px; }
+border-radius: 8px;
+box-shadow: inset 0em 0 2em rgba(212, 212, 216, 0.3); }
 .col-md-9 {
 background: none; } 
  
@@ -489,7 +490,7 @@ opacity: 1.0;
 border-radius: 50%;
 overflow: hidden; }   
 #lion_image:after {
-content:url("https://i.postimg.cc/T3sKM6TQ/Bez-nazwy.webp");
+content:url("https://i.postimg.cc/mrbB5pH3/Bez-nazwy-1.webp");
 position:absolute;
 	left: -4.2px;
 	top: 4px; }
