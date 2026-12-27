@@ -775,6 +775,8 @@ img[src$="wet.png"] {
 div.feature.auto.center img {
 content: url("https://imgur.com/dkB3Gz1.png") !important;}
 
+
+*{cursor: url('https://cdn.cursors-4u.net/previews/azure-gold-aura-gold-aura-working-in-background-cb106576-preview-32.webp') 6 2, auto !important;
 	
 /* CREDIT - no touchy this part, the code will work just fine */
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
