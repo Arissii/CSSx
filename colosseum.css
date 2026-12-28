@@ -138,7 +138,7 @@ border: none !important;
 border-radius: 4px !important; }
 
 .navbar li a:hover {
-background: linear-gradient(180deg,rgba(62, 42, 20, 1) 0%, rgba(136, 85, 27, 0.8) 100%); !important;
+background: linear-gradient(180deg,rgba(62, 42, 20, 1) 0%, rgba(136, 85, 27, 0.8) 100%) !important;
   background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre-v2.png");
 color: #FFEED6 !important; 
 text-shadow: 2px 2px 4px #FEFFFF;
@@ -298,7 +298,7 @@ color: #FFEED6 !important; }
 
 	#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
 		background-color: #3E2A14 !important;
-		border-left: 6px solid #HEX !important;
+		border-left: 6px solid #3E2A14 !important;
 		color: #FFEED6 !important;
 		border-top-right-radius: 5px !important;
 		border-bottom-right-radius: 5px !important;
@@ -589,7 +589,7 @@ border-bottom: none !important; }
 .cave-grid:hover,
 .mound-grid:hover {
   background: linear-gradient(180deg,rgba(62, 42, 20, 0.1) 0%, rgba(136, 85, 27, 0.1) 100%) !important;
-  border-color: #FFEED6 !important;
+  border-color: #FFEED6 !important; }
 
 
 /* BOXES
