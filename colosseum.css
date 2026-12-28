@@ -740,7 +740,7 @@ margin-left:-40px; }
 
 /* NIGHT */
 img[src$="night.png"] {
-content:url(https://imgur.com/e2dIndz.png') !important;
+content:url('https://imgur.com/e2dIndz.png') !important;
 width:30px !important;
 margin-left:-40px; }
 
