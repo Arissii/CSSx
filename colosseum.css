@@ -670,96 +670,89 @@ Please do not remove credit
 width: 170.5px;
 margin: auto;
 
+/* king dynasty */
+img[src$="den_ancestors.png"] {
+content: url('https://imgur.com/5F9yaAB.png')!important;
+width: 240px;
+height: auto;
+border: none !important;
+border-radius: 4px !important; }
+	
+/* pride dynasty */
+img[src$="ancestorsfem.png"] {
+content: url('https://imgur.com/5F9yaAB.png')!important;
+width: 240px;
+height: auto;
+border: none !important;
+border-radius: 4px !important;
+}
 
+/* achievements */
+img[src$="den_achievements.png"] {
+content: url('https://imgur.com/5F9yaAB.png')!important;
+width: 240px;
+height: auto;
+border: none !important;
+border-radius: 4px !important;
+}
+	
+/* showcase */
+img[src$="den_showcase.png"] {
+content: url('https://imgur.com/5F9yaAB.png')!important;
+width: 240px;
+height: auto;
+border: none !important;
+border-radius: 4px !important;
+}
 
-	/* king dynasty */
-	img[src$="den_ancestors.png"] {
-		content: url('https://imgur.com/5F9yaAB.png')!important;
-		width: 240px;
-	height: auto;
-	border: none !important;
-	border-radius: 4px !important;
-	
-	}
-	
-	/* pride dynasty */
-	img[src$="ancestorsfem.png"] {
-		content: url('https://imgur.com/5F9yaAB.png')!important;
-		width: 240px;
-	height: auto;
-	border: none !important;
-	border-radius: 4px !important;
-	}
-	
-	/* achievements */
-	img[src$="den_achievements.png"] {
-		content: url('https://imgur.com/5F9yaAB.png')!important;
-		width: 240px;
-	height: auto;
-	border: none !important;
-	border-radius: 4px !important;
-	
-	}
-	
-	/* showcase */
-	img[src$="den_showcase.png"] {
-		content: url('https://imgur.com/5F9yaAB.png')!important;
-		width: 240px;
-	height: auto;
-	border: none !important;
-	border-radius: 4px !important;
-	}
-	
-	/* beetle book */
-	img[src$="den_beetlebook.png"] {
-	content: url('https://imgur.com/5F9yaAB.png')!important;
-	width: 240px;
-	height: auto;
-	border: none !important;
-	border-radius: 4px !important;
-	}
-
+/* beetle book */
+img[src$="den_beetlebook.png"] {
+content: url('https://imgur.com/5F9yaAB.png')!important;
+width: 240px;
+height: auto;
+border: none !important;
+border-radius: 4px !important;
+}
 
 /* MEMBER ONLINE */
-.member-online {
-    background: rgba(207,207,207,0);
-    content:url('https://imgur.com/JzYpMMq.png')!important;
-    width: 25px!important;
-    height: 25px;
+member-online {
+background: rgba(207,207,207,0);
+content:url('https://imgur.com/JzYpMMq.png')!important;
+width: 25px!important;
+height: 25px;
 }
-/* MEMBER OFFLINE */
+/* MEMBER OFFLINE *
 .member-offline {
-    background: rgba(207,207,207,0);
-    content:url('https://imgur.com/swgPGoc.png')!important;
-    width: 25px!important;
-    height: 25px;
+background: rgba(207,207,207,0);
+content:url('https://imgur.com/swgPGoc.png')!important;
+width: 25px!important;
+height: 25px;
 }	
 
 	
 }
-
-/* DAY */
+/* DAY *
 img[src$="day.png"] {
-    content:url('https://imgur.com/CBKS2AW.png')!important;
-    width:20px!important;
-	margin-left:-40px;
+content:url('https://imgur.com/CBKS2AW.png')!important;
+width:20px!important;
+margin-left:-40px;
 }
-/* NIGHT */
+/* NIGHT *
 img[src$="night.png"] {
-    content:url('https://imgur.com/kr9dpfn.png')!important;
-    width:20px!important;
-	margin-left:-40px;
+content:url('https://imgur.com/kr9dpfn.png')!important;
+width:20px!important;
+margin-left:-40px;
 }
 
-/* DRY SEASON */
+/* DRY SEASON *
 img[src$="dry.png"] {
-    content:url('https://imgur.com/63Y6arg.png')!important;
-    width:20px!important;
+content:url('https://imgur.com/63Y6arg.png')!important;
+width:20px!important;
 }
-/* WET SEASON */
+/* WET SEASON *
 img[src$="wet.png"] {
-    content:url('https://imgur.com/dsXgeQ7.png')!important;
-    width:20px!important;
+content:url('https://imgur.com/dsXgeQ7.png')!important;
+width:20px!important;
 }
 	
 	
@@ -770,7 +763,7 @@ content: url("https://imgur.com/dkB3Gz1.png") !important;}
 
 
 /* CURSOR */
-*{cursor: url('https://cdn.cursors-4u.net/previews/da-vinci-s-pen-ac944e9f-32.webp') 32 32, auto !important;
+*{cursor: url(https://cdn.cursors-4u.net/previews/da-vinci-s-pen-ac944e9f-32.webp) 32 32, auto !important;
 
   
 /* CREDIT - no touchy this part, the code will work just fine */
