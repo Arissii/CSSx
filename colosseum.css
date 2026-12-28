@@ -735,26 +735,26 @@ height: 25px;
 }
 /* DAY */
 img[src$="day.png"] {
-content:url('https://imgur.com/CBKS2AW.png') !important;
-width:20px !important;
+content:url('https://imgur.com/iYRg1jp.png') !important;
+width:30px !important;
 margin-left:-40px;
 }
 /* NIGHT */
 img[src$="night.png"] {
-content:url('https://imgur.com/kr9dpfn.png') !important;
-width:20px !important;
+content:url(https://imgur.com/e2dIndz.png') !important;
+width:30px !important;
 margin-left:-40px;
 }
 
 /* DRY SEASON */
 img[src$="dry.png"] {
-content:url('https://imgur.com/63Y6arg.png') !important;
-width:20px !important;
+content:url('https://imgur.com/nVUK7Bm.png') !important;
+width:30px !important;
 }
 /* WET SEASON */
 img[src$="wet.png"] {
-content:url('https://imgur.com/dsXgeQ7.png') !important;
-width:20px !important;
+content:url('https://imgur.com/4wnayjw.png') !important;
+width:30px !important;
 }
 	
 	
