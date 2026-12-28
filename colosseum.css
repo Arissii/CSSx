@@ -713,46 +713,48 @@ height: auto;
 border: none !important;
 border-radius: 4px !important;
 }
-
+}
+	
 /* MEMBER ONLINE */
-member-online {
-background: rgba(207,207,207,0);
-content:url('https://imgur.com/JzYpMMq.png')!important;
-width: 25px!important;
+.member-online {
+background: rgba(207,207,207,0) !important;
+content:url('https://imgur.com/JzYpMMq.png') !important;
+width: 25px !important;
 height: 25px;
 }
-/* MEMBER OFFLINE *
+	
+/* MEMBER OFFLINE */
 .member-offline {
 background: rgba(207,207,207,0);
-content:url('https://imgur.com/swgPGoc.png')!important;
-width: 25px!important;
+content:url('https://imgur.com/swgPGoc.png') !important;
+width: 25px !important;
 height: 25px;
 }	
 
 	
 }
-/* DAY *
+/* DAY */
 img[src$="day.png"] {
-content:url('https://imgur.com/CBKS2AW.png')!important;
-width:20px!important;
+content:url('https://imgur.com/CBKS2AW.png') !important;
+width:20px !important;
 margin-left:-40px;
 }
-/* NIGHT *
+/* NIGHT */
 img[src$="night.png"] {
-content:url('https://imgur.com/kr9dpfn.png')!important;
-width:20px!important;
+content:url('https://imgur.com/kr9dpfn.png') !important;
+width:20px !important;
 margin-left:-40px;
 }
 
-/* DRY SEASON *
+/* DRY SEASON */
 img[src$="dry.png"] {
-content:url('https://imgur.com/63Y6arg.png')!important;
-width:20px!important;
+content:url('https://imgur.com/63Y6arg.png') !important;
+width:20px !important;
 }
-/* WET SEASON *
+/* WET SEASON */
 img[src$="wet.png"] {
-content:url('https://imgur.com/dsXgeQ7.png')!important;
-width:20px!important;
+content:url('https://imgur.com/dsXgeQ7.png') !important;
+width:20px !important;
 }
 	
 	
@@ -763,7 +765,7 @@ content: url("https://imgur.com/dkB3Gz1.png") !important;}
 
 
 /* CURSOR */
-*{cursor: url(https://cdn.cursors-4u.net/previews/da-vinci-s-pen-ac944e9f-32.webp) 32 32, auto !important;
+*{cursor: url(https://cdn.cursors-4u.net/previews/da-vinci-s-pen-ac944e9f-32.webp) 32 32, auto !important; }
 
   
 /* CREDIT - no touchy this part, the code will work just fine */
