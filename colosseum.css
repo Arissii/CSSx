@@ -107,7 +107,7 @@ color: #D78930 !important;
 /* MAIN PANEL - The panel in front of your background image. */
 
 .container.main {
-background: /*#9E631F8*/ rgba(158, 99, 31, 0.8)  ;
+background: /*#9E631F8*/ rgba(158, 99, 31, 0.6)  ;
 border: none ;
 box-shadow: none;
 border-radius: 4px; }
